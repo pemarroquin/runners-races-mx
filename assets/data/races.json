@@ -1202,9 +1202,21 @@
       "notes": "Sold out: registration now only accepts coupons bought in advance. From $869 MXN, cap 3,500 participants. Start/finish venue still to be confirmed by the organizer.",
       "notesEs": "Inscripciones agotadas: el registro solo admite cupones comprados con anticipación. Desde $869 MXN, cupo de 3,500 participantes. La sede de salida y meta aún está por confirmar.",
       "start": null,
-      "sourceNotes": "time null -> 07:00 ('A partir de las 7:00 a.m.') and 'INSCRIPCIONES AGOTADAS' read on https://www.asdeporte.com/evento/barbie-run-monterrey-2026-tx3 (page header also shows 13:00 h, a timezone-style artifact seen on all Asdeporte pages; start/finish still 'Por confirmar'). Conflict: https://idemsport.com/calendario-2026/ lists venue Fundidora; venue kept null because the organizer page says Por confirmar. signupUrl kept (page says button still open for pre-bought coupons, not proof registration is dead). notes updated: previous 'Registration open' sentence was false. | Re-checked 2026-11-30: Asdeporte event page now gives a concrete start/finish — Grúa Portal, parking entrance 7, Parque Fundidora — replacing the prior 'Por confirmar.' Matches idemsport.com's 'Fundidora' listing, previously unconfirmed. Registration still shows sold out (coupon-only), unchanged. Time conflict unchanged (page header 13:00 vs body 7:00 a.m., known Asdeporte artifact). No cancellation/postponement news found.",
+      "sourceNotes": "time null -> 07:00 ('A partir de las 7:00 a.m.') and 'INSCRIPCIONES AGOTADAS' read on https://www.asdeporte.com/evento/barbie-run-monterrey-2026-tx3 (page header also shows 13:00 h, a timezone-style artifact seen on all Asdeporte pages; start/finish still 'Por confirmar'). Conflict: https://idemsport.com/calendario-2026/ lists venue Fundidora; venue kept null because the organizer page says Por confirmar. signupUrl kept (page says button still open for pre-bought coupons, not proof registration is dead). notes updated: previous 'Registration open' sentence was false. | Re-checked 2026-11-30: Asdeporte event page now gives a concrete start/finish — Grúa Portal, parking entrance 7, Parque Fundidora — replacing the prior 'Por confirmar.' Matches idemsport.com's 'Fundidora' listing, previously unconfirmed. Registration still shows sold out (coupon-only), unchanged. Time conflict unchanged (page header 13:00 vs body 7:00 a.m., known Asdeporte artifact). No cancellation/postponement news found. Course maps from https://www.asdeporte.com/evento/barbie-run-monterrey-2026-tx3/ruta (uploaded 2026-11-18), added 2026-12-03 by fetch-course-maps.",
       "status": "ok",
-      "lastVerified": "2026-11-30"
+      "lastVerified": "2026-11-30",
+      "courseMaps": [
+        {
+          "url": "https://d3cnkhyiyh0ve2.cloudfront.net/upload/2026/11/1795022944310_Barbie-MTY-26-ruta-3k.jpg",
+          "distance": "3K",
+          "kind": "route"
+        },
+        {
+          "url": "https://d3cnkhyiyh0ve2.cloudfront.net/upload/2026/11/1795023088811_Barbie-MTY-26-ruta-10k.jpg",
+          "distance": "10K",
+          "kind": "route"
+        }
+      ]
     },
     {
       "id": "maraton-powerade-monterrey-2026",
@@ -3578,9 +3590,26 @@
       "confidence": "high",
       "notes": "Held at Estadio Akron, Zapopan.",
       "notesEs": "Se realiza en el Estadio Akron, Zapopan.",
-      "sourceNotes": "Read on https://asdeporte.com/evento/invierno-guadalajara-2026-07h/datos-del-evento : time null -> 06:30 (15K 6:30, 10K 6:40, 5K 6:50; header 12:30 h ignored); signupUrl null -> that page (Inscribirme active, 2026 edition). Venue Estadio Akron, Zapopan unchanged; date 2026-12-13 confirmed. Prior sourceNotes: Date agrees across tritour + runera (asdeporte slug invierno-...-07h).",
+      "sourceNotes": "Read on https://asdeporte.com/evento/invierno-guadalajara-2026-07h/datos-del-evento : time null -> 06:30 (15K 6:30, 10K 6:40, 5K 6:50; header 12:30 h ignored); signupUrl null -> that page (Inscribirme active, 2026 edition). Venue Estadio Akron, Zapopan unchanged; date 2026-12-13 confirmed. Prior sourceNotes: Date agrees across tritour + runera (asdeporte slug invierno-...-07h). Course maps from https://asdeporte.com/evento/invierno-guadalajara-2026-07h/ruta (uploaded 2026-11-20), added 2026-12-03 by fetch-course-maps.",
       "status": "ok",
-      "lastVerified": "2026-10-24"
+      "lastVerified": "2026-10-24",
+      "courseMaps": [
+        {
+          "url": "https://d3cnkhyiyh0ve2.cloudfront.net/upload/2026/11/1795203921193_Invierno-GDL-26-ruta-5k.jpg",
+          "distance": "5K",
+          "kind": "route"
+        },
+        {
+          "url": "https://d3cnkhyiyh0ve2.cloudfront.net/upload/2026/11/1795204037068_Invierno-GDL-26-ruta-10k.jpg",
+          "distance": "10K",
+          "kind": "route"
+        },
+        {
+          "url": "https://d3cnkhyiyh0ve2.cloudfront.net/upload/2026/11/1795204095541_Invierno-GDL-26-ruta-15k.jpg",
+          "distance": "15K",
+          "kind": "route"
+        }
+      ]
     },
     {
       "id": "shrek-run-guadalajara-2027",
@@ -6677,7 +6706,7 @@
       "confidence": "high",
       "notes": "Winter stop of the Circuito de las Estaciones. From $755; a virtual option is also available.",
       "notesEs": "Fecha de invierno del Circuito de las Estaciones. Desde $755; también hay opción virtual.",
-      "sourceNotes": "Time conflict: runera.mx 06:30 vs Asdeporte convocatoria 6:15 — used Asdeporte. Same series as existing estaciones-otono-cdmx-2026 (different stop). Course maps from https://www.asdeporte.com/evento/invierno-cdmx-2026-ug4/ruta (uploaded 2026-10-12), added 2026-10-25 by fetch-course-maps. | Re-verified 2026-11-30: Asdeporte convocatoria confirms Sun Dec 6 2026, start Calle Alborada/finish Av. Zacatépetl, 6:15 a.m. start matching stored time (header 12:15 h is the known Asdeporte placeholder artifact), virtual option open, registration open. No postponement/cancellation notice found.",
+      "sourceNotes": "Time conflict: runera.mx 06:30 vs Asdeporte convocatoria 6:15 — used Asdeporte. Same series as existing estaciones-otono-cdmx-2026 (different stop). Course maps from https://www.asdeporte.com/evento/invierno-cdmx-2026-ug4/ruta (uploaded 2026-10-12), added 2026-10-25 by fetch-course-maps. | Re-verified 2026-11-30: Asdeporte convocatoria confirms Sun Dec 6 2026, start Calle Alborada/finish Av. Zacatépetl, 6:15 a.m. start matching stored time (header 12:15 h is the known Asdeporte placeholder artifact), virtual option open, registration open. No postponement/cancellation notice found. Course maps from https://www.asdeporte.com/evento/invierno-cdmx-2026-ug4/ruta (uploaded 2026-11-03), added 2026-12-03 by fetch-course-maps.",
       "courseMaps": [
         {
           "url": "https://d3cnkhyiyh0ve2.cloudfront.net/upload/2026/10/1791843851621_Invierno-CDMX-26-ruta-5k.jpg",
@@ -6686,6 +6715,16 @@
         },
         {
           "url": "https://d3cnkhyiyh0ve2.cloudfront.net/upload/2026/10/1791843884572_Invierno-CDMX-26-ruta-10k.jpg",
+          "distance": "10K",
+          "kind": "route"
+        },
+        {
+          "url": "https://d3cnkhyiyh0ve2.cloudfront.net/upload/2026/11/1793746163513_Invierno-CDMX-26-ruta-5k-B.jpg",
+          "distance": "5K",
+          "kind": "route"
+        },
+        {
+          "url": "https://d3cnkhyiyh0ve2.cloudfront.net/upload/2026/11/1793746265785_Invierno-CDMX-26-ruta-10k-B.jpg",
           "distance": "10K",
           "kind": "route"
         }
@@ -6718,7 +6757,7 @@
       "confidence": "high",
       "notes": "Capped at 4,000 runners. From $400.",
       "notesEs": "Cupo limitado a 4,000 participantes. Desde $400.",
-      "sourceNotes": "Asdeporte + runera.mx agree. Course maps from https://www.asdeporte.com/evento/carrera-uvm-2026-oqv/ruta (uploaded 2026-10-20), added 2026-10-25 by fetch-course-maps. | Re-verified 2026-11-30: Asdeporte convocatoria confirms Sun Dec 6 2026, Paseo de la Reforma/Torre Mayor start, 6:30 a.m. start (header 12:30 h is the known Asdeporte placeholder artifact), registration open, cap 4,000. No cancellation news found.",
+      "sourceNotes": "Asdeporte + runera.mx agree. Course maps from https://www.asdeporte.com/evento/carrera-uvm-2026-oqv/ruta (uploaded 2026-10-20), added 2026-10-25 by fetch-course-maps. | Re-verified 2026-11-30: Asdeporte convocatoria confirms Sun Dec 6 2026, Paseo de la Reforma/Torre Mayor start, 6:30 a.m. start (header 12:30 h is the known Asdeporte placeholder artifact), registration open, cap 4,000. No cancellation news found. Course maps from https://www.asdeporte.com/evento/carrera-uvm-2026-oqv/ruta (uploaded 2026-11-06), added 2026-12-03 by fetch-course-maps.",
       "start": {
         "lat": 19.4243358,
         "lng": -99.1752954,
@@ -6737,6 +6776,21 @@
         },
         {
           "url": "https://d3cnkhyiyh0ve2.cloudfront.net/upload/2026/10/1792523651310_UVM-26-ruta-10k.jpg",
+          "distance": "10K",
+          "kind": "route"
+        },
+        {
+          "url": "https://d3cnkhyiyh0ve2.cloudfront.net/upload/2026/11/1793930275375_Carrera-UVM-CDMX-2026_Ruta-3k-B.jpg",
+          "distance": "3K",
+          "kind": "route"
+        },
+        {
+          "url": "https://d3cnkhyiyh0ve2.cloudfront.net/upload/2026/11/1793930386842_Carrera-UVM-CDMX-2026_Ruta-5k-B.jpg",
+          "distance": "5K",
+          "kind": "route"
+        },
+        {
+          "url": "https://d3cnkhyiyh0ve2.cloudfront.net/upload/2026/11/1793930444028_UVM-26-ruta-10k-B.jpg",
           "distance": "10K",
           "kind": "route"
         }
@@ -6795,7 +6849,7 @@
       "confidence": "high",
       "notes": "Half marathon from Reforma to Campo Marte with Rock 'n' Roll series live music.",
       "notesEs": "Medio maratón de Reforma a Campo Marte con la música en vivo de la serie Rock 'n' Roll.",
-      "sourceNotes": "runera.mx: \"Inscripciones cerradas\", 06:30; Asdeporte convocatoria: 6:15, external registration runrocknroll.com/events/mexico-city/register — signupUrl left null because runera reports registration closed. Course maps from https://www.asdeporte.com/evento/rock-n-roll-mexico-city-2026-ubr/ruta (uploaded 2026-09-03), added 2026-10-25 by fetch-course-maps.",
+      "sourceNotes": "runera.mx: \"Inscripciones cerradas\", 06:30; Asdeporte convocatoria: 6:15, external registration runrocknroll.com/events/mexico-city/register — signupUrl left null because runera reports registration closed. Course maps from https://www.asdeporte.com/evento/rock-n-roll-mexico-city-2026-ubr/ruta (uploaded 2026-09-03), added 2026-10-25 by fetch-course-maps. Course maps from https://www.asdeporte.com/evento/rock-n-roll-mexico-city-2026-ubr/ruta (uploaded 2026-11-30), added 2026-12-03 by fetch-course-maps.",
       "start": {
         "lat": 19.426038711831758,
         "lng": -99.1943719916664,
@@ -6805,6 +6859,11 @@
         {
           "url": "https://d3cnkhyiyh0ve2.cloudfront.net/upload/2026/9/1788454407936_RR-Mexico-26-ruta-1500x852-sep-3.jpg",
           "distance": null,
+          "kind": "route"
+        },
+        {
+          "url": "https://d3cnkhyiyh0ve2.cloudfront.net/upload/2026/11/1796057566812_RR-Mex-26-ruta-21k-nov-30.jpg",
+          "distance": "21K",
           "kind": "route"
         }
       ]
