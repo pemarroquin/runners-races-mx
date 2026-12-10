@@ -3580,9 +3580,26 @@
       "confidence": "high",
       "notes": "Held at Estadio Akron, Zapopan.",
       "notesEs": "Se realiza en el Estadio Akron, Zapopan.",
-      "sourceNotes": "Read on https://asdeporte.com/evento/invierno-guadalajara-2026-07h/datos-del-evento : time null -> 06:30 (15K 6:30, 10K 6:40, 5K 6:50; header 12:30 h ignored); signupUrl null -> that page (Inscribirme active, 2026 edition). Venue Estadio Akron, Zapopan unchanged; date 2026-12-13 confirmed. Prior sourceNotes: Date agrees across tritour + runera (asdeporte slug invierno-...-07h). Re-checked 2026-12-07: asdeporte.com page unchanged (date/venue/times, registration open), no cancellation notice. Web search found nothing new.",
+      "sourceNotes": "Read on https://asdeporte.com/evento/invierno-guadalajara-2026-07h/datos-del-evento : time null -> 06:30 (15K 6:30, 10K 6:40, 5K 6:50; header 12:30 h ignored); signupUrl null -> that page (Inscribirme active, 2026 edition). Venue Estadio Akron, Zapopan unchanged; date 2026-12-13 confirmed. Prior sourceNotes: Date agrees across tritour + runera (asdeporte slug invierno-...-07h). Re-checked 2026-12-07: asdeporte.com page unchanged (date/venue/times, registration open), no cancellation notice. Web search found nothing new. Course maps from https://asdeporte.com/evento/invierno-guadalajara-2026-07h/ruta (uploaded 2026-12-08), added 2026-12-09 by fetch-course-maps.",
       "status": "ok",
-      "lastVerified": "2026-12-07"
+      "lastVerified": "2026-12-07",
+      "courseMaps": [
+        {
+          "url": "https://d3cnkhyiyh0ve2.cloudfront.net/upload/2026/12/1796754010517_Invierno-GDL-26-ruta-5k-dic-7.jpg",
+          "distance": "5K",
+          "kind": "route"
+        },
+        {
+          "url": "https://d3cnkhyiyh0ve2.cloudfront.net/upload/2026/12/1796754042506_Invierno-GDL-26-ruta-10k-dic-7.jpg",
+          "distance": "10K",
+          "kind": "route"
+        },
+        {
+          "url": "https://d3cnkhyiyh0ve2.cloudfront.net/upload/2026/12/1796754085185_Invierno-GDL-26-ruta-15k-dic-7.jpg",
+          "distance": "15K",
+          "kind": "route"
+        }
+      ]
     },
     {
       "id": "shrek-run-guadalajara-2027",
@@ -6802,7 +6819,7 @@
       "confidence": "high",
       "notes": "Half marathon from Reforma to Campo Marte with Rock 'n' Roll series live music.",
       "notesEs": "Medio maratón de Reforma a Campo Marte con la música en vivo de la serie Rock 'n' Roll.",
-      "sourceNotes": "runera.mx: \"Inscripciones cerradas\", 06:30; Asdeporte convocatoria: 6:15, external registration runrocknroll.com/events/mexico-city/register — signupUrl left null because runera reports registration closed. Course maps from https://www.asdeporte.com/evento/rock-n-roll-mexico-city-2026-ubr/ruta (uploaded 2026-09-03), added 2026-10-25 by fetch-course-maps. Re-verified 2026-12-07: asdeporte confirms 06:15/13 Dec/venue unchanged. runrocknroll.com/events/mexico-city/register now shows live, open registration for this half marathon (Dec 13, $75 USD, $60 sale) — signupUrl restored from null; the old runera.mx URL 404s this round, not treated as evidence of a change. No cancellation found.",
+      "sourceNotes": "runera.mx: \"Inscripciones cerradas\", 06:30; Asdeporte convocatoria: 6:15, external registration runrocknroll.com/events/mexico-city/register — signupUrl left null because runera reports registration closed. Course maps from https://www.asdeporte.com/evento/rock-n-roll-mexico-city-2026-ubr/ruta (uploaded 2026-09-03), added 2026-10-25 by fetch-course-maps. Re-verified 2026-12-07: asdeporte confirms 06:15/13 Dec/venue unchanged. runrocknroll.com/events/mexico-city/register now shows live, open registration for this half marathon (Dec 13, $75 USD, $60 sale) — signupUrl restored from null; the old runera.mx URL 404s this round, not treated as evidence of a change. No cancellation found. Course maps from https://www.asdeporte.com/evento/rock-n-roll-mexico-city-2026-ubr/ruta (uploaded 2026-12-09), added 2026-12-09 by fetch-course-maps.",
       "start": {
         "lat": 19.426038711831758,
         "lng": -99.1943719916664,
@@ -6812,6 +6829,11 @@
         {
           "url": "https://d3cnkhyiyh0ve2.cloudfront.net/upload/2026/9/1788454407936_RR-Mexico-26-ruta-1500x852-sep-3.jpg",
           "distance": null,
+          "kind": "route"
+        },
+        {
+          "url": "https://d3cnkhyiyh0ve2.cloudfront.net/upload/2026/12/1796833796559_RR-Mex-26-ruta-21k-dic-9.jpg",
+          "distance": "21K",
           "kind": "route"
         }
       ],
