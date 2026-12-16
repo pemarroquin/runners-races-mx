@@ -7628,12 +7628,24 @@
       "confidence": "high",
       "notes": "Year-end race with 6.5K and 13K and over $67,000 MXN in prize money. From $350 MXN.",
       "notesEs": "Carrera de fin de año con 6.5K y 13K y más de $67,000 MXN en premios. Desde $350 MXN.",
-      "sourceNotes": "Organizer name not stated (contact pavigue@outlook.com, same as Jonnatan Morales/Cruz Roja). Coords 19.2849387,-99.6762522.",
+      "sourceNotes": "Organizer name not stated (contact pavigue@outlook.com, same as Jonnatan Morales/Cruz Roja). Coords 19.2849387,-99.6762522. Course maps from https://www.asdeporte.com/evento/10ma-edicio-n-la-gran-carrera-fin-de-an-o-toluca-2026-y8d/ruta (uploaded 2026-12-10), added 2026-12-16 by fetch-course-maps.",
       "start": {
         "lat": 19.2849387,
         "lng": -99.6762522,
         "approx": true
-      }
+      },
+      "courseMaps": [
+        {
+          "url": "https://d3cnkhyiyh0ve2.cloudfront.net/upload/2026/12/1796945664587_RUTA%207K%20GRAN%20CARRERA%20DE%20FIN%20DE%20A%C3%83%C2%91O.jpg",
+          "distance": "7K",
+          "kind": "route"
+        },
+        {
+          "url": "https://d3cnkhyiyh0ve2.cloudfront.net/upload/2026/12/1796945678484_RUTA%2014K%20GRAN%20CARRERA%20DE%20FIN%20DE%20A%C3%83%C2%91O%202027.jpg",
+          "distance": "14K",
+          "kind": "route"
+        }
+      ]
     },
     {
       "id": "backyard-ftmx-2027",
