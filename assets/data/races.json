@@ -1779,9 +1779,9 @@
         "lng": -100.2847,
         "approx": true
       },
-      "sourceNotes": "On both calendars. Re-checked 2026-12-14: idemsport.com/calendario-2026/ still lists Fundidora, Monterrey, Dec 20, no cancellation notice. No dedicated event/registration page found for this race (organizer: Trotime); signupUrl left null.",
+      "sourceNotes": "On both calendars. Re-checked 2026-12-14: idemsport.com/calendario-2026/ still lists Fundidora, Monterrey, Dec 20, no cancellation notice. No dedicated event/registration page found for this race (organizer: Trotime); signupUrl left null. Re-checked 2026-12-18: idemsport.com/calendario-2026/ still returns a bot-verification shell (no page text), same as before. No alternate source found (search for Trotime/Run Santa Run Monterrey 2026 surfaced only 2024-edition coverage). Unreachable source is not evidence of a change; record left as-is.",
       "status": "ok",
-      "lastVerified": "2026-12-14"
+      "lastVerified": "2026-12-18"
     },
     {
       "id": "reto-final-2026",
@@ -6868,8 +6868,8 @@
       "confidence": "high",
       "notes": "Night 10K on the Circuito Universitario with a rave theme. $749.",
       "notesEs": "10K nocturna por el Circuito Universitario con temática rave. $749.",
-      "sourceNotes": "Emoción Deportiva + runera.mx agree. First verification 2026-12-11 via emociondeportiva.com: date/venue/time confirmed. No cancellation found. Re-checked 2026-12-14 via emociondeportiva.com: date/time/venue unchanged. No cancellation/postponement found in search.",
-      "lastVerified": "2026-12-14",
+      "sourceNotes": "Emoción Deportiva + runera.mx agree. First verification 2026-12-11 via emociondeportiva.com: date/venue/time confirmed. No cancellation found. Re-checked 2026-12-14 via emociondeportiva.com: date/time/venue unchanged. No cancellation/postponement found in search. Re-checked 2026-12-18 via emociondeportiva.com: date/time/venue/registration-open unchanged. No cancellation/postponement found in search.",
+      "lastVerified": "2026-12-18",
       "status": "ok"
     },
     {
@@ -6895,14 +6895,14 @@
       "confidence": "high",
       "notes": "Poinsettia-themed 5K with kids' races from 100 to 400 m. From $300.",
       "notesEs": "5K con temática de flor de nochebuena y carreras infantiles de 100 a 400 m. Desde $300.",
-      "sourceNotes": "Asdeporte + runera.mx agree. Re-checked 2026-12-14 via asdeporte.com: date/time/venue unchanged, registration open. No cancellation/postponement found in search.",
+      "sourceNotes": "Asdeporte + runera.mx agree. Re-checked 2026-12-14 via asdeporte.com: date/time/venue unchanged, registration open. No cancellation/postponement found in search. Re-checked 2026-12-18 via asdeporte.com: date/time/venue unchanged, registration page live. No cancellation/postponement found in search.",
       "start": {
         "lat": 19.2907936,
         "lng": -99.098584,
         "approx": true
       },
       "status": "ok",
-      "lastVerified": "2026-12-14"
+      "lastVerified": "2026-12-18"
     },
     {
       "id": "christmas-run-2026",
@@ -6930,7 +6930,7 @@
       "confidence": "high",
       "notes": "Christmas race on Reforma with kids' races. From $600.",
       "notesEs": "Carrera navideña en Reforma con carreras infantiles. Desde $600.",
-      "sourceNotes": "Asdeporte + runera.mx agree; kit pickup at Complejo Cultural Los Pinos per haid.app snippet (not used). Re-checked 2026-12-14: asdeporte.com datos-del-evento page literally states \"Sábado 19 de diciembre de 2026\" (confirmed Saturday by calendar), not Sunday Dec 20 as previously stored -- date corrected. Venue/time/price otherwise unchanged. Page also has an image titled \"COMUNICADO CHRISTMAS\" whose text could not be extracted; worth a manual look next sweep. No other cancellation/postponement notice found.",
+      "sourceNotes": "Asdeporte + runera.mx agree; kit pickup at Complejo Cultural Los Pinos per haid.app snippet (not used). Re-checked 2026-12-14: asdeporte.com datos-del-evento page literally states \"Sábado 19 de diciembre de 2026\" (confirmed Saturday by calendar), not Sunday Dec 20 as previously stored -- date corrected. Venue/time/price otherwise unchanged. Page also has an image titled \"COMUNICADO CHRISTMAS\" whose text could not be extracted; worth a manual look next sweep. No other cancellation/postponement notice found. Re-checked 2026-12-18: asdeporte.com datos-del-evento confirms date (Sat Dec 19), time (06:15), venue (Paseo de la Reforma) unchanged. Page banner/title now also reads \"CHRISTMAS RUN 2026 AGOTADO\" (sold out) while the pricing section on the same page still shows prices -- single-source, internally conflicting signal, not applied to signupUrl; flagged for next sweep to resolve with a second source. COMUNICADO image text still not extractable. No cancellation/postponement found in search.",
       "start": {
         "lat": 19.4229704,
         "lng": -99.1756764,
@@ -7511,8 +7511,8 @@
       "confidence": "high",
       "notes": "Night 10K trail race. $450 MXN plus fees; price goes up 1 November.",
       "notesEs": "Trail nocturno de 10K. $450 MXN más servicios; el precio sube el 1 de noviembre.",
-      "sourceNotes": "Rendered carrerasmexico page (not an empty shell). Also on running.life. First verification 2026-12-11 via carrerasmexico.com (single-source, small local event, but a live rendered page, not a shell): date/venue/time confirmed. No cancellation found. Re-checked 2026-12-14 via carrerasmexico.com: date/venue/time/registration status unchanged, no cancellation notice. Web search found nothing specific to this event.",
-      "lastVerified": "2026-12-14",
+      "sourceNotes": "Rendered carrerasmexico page (not an empty shell). Also on running.life. First verification 2026-12-11 via carrerasmexico.com (single-source, small local event, but a live rendered page, not a shell): date/venue/time confirmed. No cancellation found. Re-checked 2026-12-14 via carrerasmexico.com: date/venue/time/registration status unchanged, no cancellation notice. Web search found nothing specific to this event. Re-checked 2026-12-18 via carrerasmexico.com: date (Sat Dec 19), time (19:00), venue (Campamento Huixtla, Malinalco) unchanged. Registration still open but closes today per site; card only, cash/OXXO no longer accepted. No cancellation/postponement notice found.",
+      "lastVerified": "2026-12-18",
       "status": "ok"
     },
     {
@@ -7540,14 +7540,14 @@
       "confidence": "high",
       "notes": "Christmas-themed half marathon at Parque Bicentenario. Cash prizes for the top three of each distance. From $400 MXN.",
       "notesEs": "Medio maratón navideño en el Parque Bicentenario. Premios en efectivo a los tres primeros de cada distancia. Desde $400 MXN.",
-      "sourceNotes": "Coords 19.2500939,-99.5816458. Re-checked 2026-12-14: asdeporte datos-del-evento page unchanged (date/venue/time/price); registration inferred open from the Inscribirme button and price. The inscripcion sub-page didn't render event-specific content on this fetch, so it wasn't used as evidence either way. No cancellation/postponement coverage found in search.",
+      "sourceNotes": "Coords 19.2500939,-99.5816458. Re-checked 2026-12-14: asdeporte datos-del-evento page unchanged (date/venue/time/price); registration inferred open from the Inscribirme button and price. The inscripcion sub-page didn't render event-specific content on this fetch, so it wasn't used as evidence either way. No cancellation/postponement coverage found in search. Re-checked 2026-12-18: asdeporte.com datos-del-evento confirms date (Sun Dec 20), time (7:00am), venue (Parque Bicentenario, Metepec) unchanged; Inscribirme button present. /inscripcion sub-page again rendered no event-specific content, not used as evidence. No cancellation/postponement found in search.",
       "start": {
         "lat": 19.2500939,
         "lng": -99.58164579999999,
         "approx": true
       },
       "status": "ok",
-      "lastVerified": "2026-12-14"
+      "lastVerified": "2026-12-18"
     },
     {
       "id": "carrera-navidena-cerrando-el-ano-con-mit",
@@ -7574,9 +7574,9 @@
       "confidence": "medium",
       "notes": "Evening Christmas run with 5K, 10K and a walk. From $490 MXN plus fees. Registration closes 2 December.",
       "notesEs": "Carrera navideña por la tarde con 5K, 10K y caminata. Desde $490 MXN más servicios. Inscripciones hasta el 2 de diciembre.",
-      "sourceNotes": "Exact venue not given (only 'Texcoco, Estado de México'). Re-checked 2026-12-14 via carrerasmexico.com: date/time/registration-open confirmed, no cancellation notice (only generic refund-policy boilerplate mentions cancellation, not an actual notice). Exact Texcoco venue still not published anywhere findable -- organizer MIT Runners has no locatable site/social; only \"Texcoco, Estado de México\" available, left as-is.",
+      "sourceNotes": "Exact venue not given (only 'Texcoco, Estado de México'). Re-checked 2026-12-14 via carrerasmexico.com: date/time/registration-open confirmed, no cancellation notice (only generic refund-policy boilerplate mentions cancellation, not an actual notice). Exact Texcoco venue still not published anywhere findable -- organizer MIT Runners has no locatable site/social; only \"Texcoco, Estado de México\" available, left as-is. Re-checked 2026-12-18 via carrerasmexico.com: date/time/venue unchanged; registration shows closed as of Dec 17 (normal pre-race close, not a cancellation). No cancellation/postponement found in search; no independent source located for exact Texcoco venue.",
       "status": "ok",
-      "lastVerified": "2026-12-14"
+      "lastVerified": "2026-12-18"
     },
     {
       "id": "6-trail-guadalupe-nopala-2026",
@@ -7601,9 +7601,9 @@
       "confidence": "high",
       "notes": "Trail race with 7K and 17K. $440 MXN.",
       "notesEs": "Trail con distancias de 7K y 17K. $440 MXN.",
-      "sourceNotes": "Also on tritour (20 Dec 2026). Lower SP-category prices exist ($330). Re-checked 2026-12-14 via chronostart.com.mx: date/time/venue/registration confirmed, no cancellation notice. Third-party listings (gotrail.run, running.life) describe it as \"Guadalupe Nopala\" without the Hueypoxtla qualifier and list 17K/7K distances; not applied since chronostart (the registration source of record) gives no conflicting city and no address either -- flagged only.",
+      "sourceNotes": "Also on tritour (20 Dec 2026). Lower SP-category prices exist ($330). Re-checked 2026-12-14 via chronostart.com.mx: date/time/venue/registration confirmed, no cancellation notice. Third-party listings (gotrail.run, running.life) describe it as \"Guadalupe Nopala\" without the Hueypoxtla qualifier and list 17K/7K distances; not applied since chronostart (the registration source of record) gives no conflicting city and no address either -- flagged only. Re-checked 2026-12-18 via chronostart.com.mx: date/time/venue/registration-open confirmed. Third-party listings still label it without the Hueypoxtla qualifier, same ambiguity as before -- not applied since chronostart gives no conflicting city. No cancellation/postponement found.",
       "status": "ok",
-      "lastVerified": "2026-12-14"
+      "lastVerified": "2026-12-18"
     },
     {
       "id": "10-gran-carrera-fin-de-ano-toluca-2026",
@@ -8987,9 +8987,9 @@
       "confidence": "high",
       "notes": "Christmas 5K. Capped at 400. 360 pesos with shirt.",
       "notesEs": "5K navideña. Cupo de 400. 360 pesos con playera.",
-      "sourceNotes": "Khronometraje + Tri Tour agree. Re-checked 2026-12-14 via khronometraje.com: date/time/venue/registration confirmed (\"Inscripciones abiertas\"), no cancellation notice. Page itself looks unfinished (empty countdown, dev placeholder for poster image) -- not treated as a change signal, flagged for a future look. No cancellation/postponement coverage found in search.",
+      "sourceNotes": "Khronometraje + Tri Tour agree. Re-checked 2026-12-14 via khronometraje.com: date/time/venue/registration confirmed (\"Inscripciones abiertas\"), no cancellation notice. Page itself looks unfinished (empty countdown, dev placeholder for poster image) -- not treated as a change signal, flagged for a future look. No cancellation/postponement coverage found in search. Re-checked 2026-12-18 via khronometraje.com: date/time/venue/registration (\"Inscripciones abiertas\") confirmed; rain-contingency clause noted, not a cancellation. No cancellation/postponement found in search.",
       "status": "ok",
-      "lastVerified": "2026-12-14"
+      "lastVerified": "2026-12-18"
     },
     {
       "id": "carrera-tunel-de-los-arboles-2027",
@@ -9816,9 +9816,9 @@
       "confidence": "high",
       "notes": "Anniversary race of the Panteras Tlaquepaque club. $385 MXN. Registration until Friday 18 December.",
       "notesEs": "Carrera de aniversario del club Panteras Tlaquepaque. $385 MXN. Inscripciones hasta el viernes 18 de diciembre.",
-      "sourceNotes": "TIM3 page: date, 06:30, price, close. Distance not in TIM3 text; 5 km from tritour.org GDL calendar. No specific venue published. 2026-12-14: tim3.com.mx blocked this tool with HTTP 403 (bot-protection, not evidence of a change). No independent source found confirming details; no cancellation/postponement news in search. Venue still unconfirmed, left null.",
+      "sourceNotes": "TIM3 page: date, 06:30, price, close. Distance not in TIM3 text; 5 km from tritour.org GDL calendar. No specific venue published. 2026-12-14: tim3.com.mx blocked this tool with HTTP 403 (bot-protection, not evidence of a change). No independent source found confirming details; no cancellation/postponement news in search. Venue still unconfirmed, left null. Re-checked 2026-12-18: tim3.com.mx still blocks with HTTP 403 (bot-protection, not evidence of a change); tritour.org has no matching event page (404); no news or social coverage found for this specific event. No independent confirmation possible again; data left unchanged.",
       "status": "ok",
-      "lastVerified": "2026-12-14"
+      "lastVerified": "2026-12-18"
     },
     {
       "id": "el-reto-final-guadalajara-2026",
@@ -10163,7 +10163,7 @@
       "confidence": "high",
       "notes": "Recreational Christmas-themed run with 1K, 5K and 10K and a post-race holiday experience; every runner gets a raffle entry. From $490.",
       "notesEs": "Carrera recreativa navideña de 1K, 5K y 10K con experiencia navideña al final; cada corredor participa en una rifa. Desde $490.",
-      "sourceNotes": "Page header shows generic '13:00 h'; body says arranque 7:00 am, body used. Course maps from https://www.asdeporte.com/evento/the-santa-run-puebla-2026-usy/ruta (uploaded 2026-08-31), added 2026-10-25 by fetch-course-maps. Re-checked 2026-12-14: asdeporte.com confirms date (Domingo 20 de diciembre de 2026), venue (Parque del Arte, Reserva Territorial Atlixcáyotl), and 7:00 am start unchanged; registration page reachable, Inscribirme active. A Dec 3 Publimetro piece about a \"Santa Run\" at Parque La Mexicana Dec 13 is a different city's edition (CDMX), not this Puebla race -- no conflict. No cancellation/postponement found.",
+      "sourceNotes": "Page header shows generic '13:00 h'; body says arranque 7:00 am, body used. Course maps from https://www.asdeporte.com/evento/the-santa-run-puebla-2026-usy/ruta (uploaded 2026-08-31), added 2026-10-25 by fetch-course-maps. Re-checked 2026-12-14: asdeporte.com confirms date (Domingo 20 de diciembre de 2026), venue (Parque del Arte, Reserva Territorial Atlixcáyotl), and 7:00 am start unchanged; registration page reachable, Inscribirme active. A Dec 3 Publimetro piece about a \"Santa Run\" at Parque La Mexicana Dec 13 is a different city's edition (CDMX), not this Puebla race -- no conflict. No cancellation/postponement found. Re-checked 2026-12-18 via asdeporte.com: date/time/venue/registration unchanged, Inscribirme active. No new cancellation/postponement coverage found.",
       "start": {
         "lat": 19.035435,
         "lng": -98.2420217,
@@ -10182,7 +10182,7 @@
         }
       ],
       "status": "ok",
-      "lastVerified": "2026-12-14"
+      "lastVerified": "2026-12-18"
     },
     {
       "id": "13-carrera-amanc-puebla-2027",
@@ -10565,9 +10565,9 @@
       "confidence": "medium",
       "notes": "5K plus kids and youth races from 100 m to 1,500 m. Adults 300 MXN, kids 50 MXN. Cap 500 runners; shirt only for the first 350 adults and 100 kids.",
       "notesEs": "5K y pruebas infantiles y juveniles de 100 m a 1,500 m. Adultos 300 MXN, niños 50 MXN. Cupo de 500 corredores; playera solo para los primeros 350 adultos y 100 niños.",
-      "sourceNotes": "Single-calendar source (Tri Tour event page); not independently confirmed on the organizer's own page, which is a poster image. Go Time page has no text details. Re-checked 2026-12-14 via tritour.org: date/venue/time unchanged (\"Domingo 20 de diciembre de 2026... calle Bellavista 268, colonia Bellavista, Saltillo\"). tritour's page links a registration URL (gotime.mx/campanitasnavidenas) but it returned HTTP 404 on this check -- an unreachable link is not evidence of a working registration, so signupUrl was left null rather than set to a dead page. Still single-calendar-source; no second independent confirmation, no cancellation news found.",
+      "sourceNotes": "Single-calendar source (Tri Tour event page); not independently confirmed on the organizer's own page, which is a poster image. Go Time page has no text details. Re-checked 2026-12-14 via tritour.org: date/venue/time unchanged (\"Domingo 20 de diciembre de 2026... calle Bellavista 268, colonia Bellavista, Saltillo\"). tritour's page links a registration URL (gotime.mx/campanitasnavidenas) but it returned HTTP 404 on this check -- an unreachable link is not evidence of a working registration, so signupUrl was left null rather than set to a dead page. Still single-calendar-source; no second independent confirmation, no cancellation news found. Re-checked 2026-12-18 via tritour.org: date/time/venue unchanged. gotime.mx registration link still referenced but not independently confirmed as live; signupUrl left null. No cancellation/postponement coverage found.",
       "status": "ok",
-      "lastVerified": "2026-12-14"
+      "lastVerified": "2026-12-18"
     },
     {
       "id": "football-run-2027",
