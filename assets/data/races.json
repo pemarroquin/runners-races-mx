@@ -6925,12 +6925,12 @@
       "venue": "Paseo de la Reforma",
       "organizer": null,
       "platform": "asdeporte",
-      "signupUrl": "https://www.asdeporte.com/evento/christmas-run-2026-z3r/datos-del-evento",
+      "signupUrl": null,
       "sourceUrl": "https://www.asdeporte.com/evento/christmas-run-2026-z3r/datos-del-evento",
       "confidence": "high",
       "notes": "Christmas race on Reforma with kids' races. From $600.",
       "notesEs": "Carrera navideña en Reforma con carreras infantiles. Desde $600.",
-      "sourceNotes": "Asdeporte + runera.mx agree; kit pickup at Complejo Cultural Los Pinos per haid.app snippet (not used). Re-checked 2026-12-14: asdeporte.com datos-del-evento page literally states \"Sábado 19 de diciembre de 2026\" (confirmed Saturday by calendar), not Sunday Dec 20 as previously stored -- date corrected. Venue/time/price otherwise unchanged. Page also has an image titled \"COMUNICADO CHRISTMAS\" whose text could not be extracted; worth a manual look next sweep. No other cancellation/postponement notice found. Re-checked 2026-12-18: asdeporte.com datos-del-evento confirms date (Sat Dec 19), time (06:15), venue (Paseo de la Reforma) unchanged. Page banner/title now also reads \"CHRISTMAS RUN 2026 AGOTADO\" (sold out) while the pricing section on the same page still shows prices -- single-source, internally conflicting signal, not applied to signupUrl; flagged for next sweep to resolve with a second source. COMUNICADO image text still not extractable. No cancellation/postponement found in search.",
+      "sourceNotes": "Asdeporte + runera.mx agree; kit pickup at Complejo Cultural Los Pinos per haid.app snippet (not used). Re-checked 2026-12-14: asdeporte.com datos-del-evento page literally states \"Sábado 19 de diciembre de 2026\" (confirmed Saturday by calendar), not Sunday Dec 20 as previously stored -- date corrected. Venue/time/price otherwise unchanged. Page also has an image titled \"COMUNICADO CHRISTMAS\" whose text could not be extracted; worth a manual look next sweep. No other cancellation/postponement notice found. Re-checked 2026-12-18: asdeporte.com datos-del-evento confirms date (Sat Dec 19), time (06:15), venue (Paseo de la Reforma) unchanged. Page banner/title now also reads \"CHRISTMAS RUN 2026 AGOTADO\" (sold out) while the pricing section on the same page still shows prices -- single-source, internally conflicting signal, not applied to signupUrl; flagged for next sweep to resolve with a second source. COMUNICADO image text still not extractable. No cancellation/postponement found in search. 2026-12-21: this race was outside this sweep's verification window (ran 2026-12-19, already in the past), but verify-sweep failed the build because status \"changed\" + a past date still carried a live signupUrl -- the exact \"pay for a race that isn't happening\" defect the sweep contract warns about. Nulled signupUrl; no new research performed on this record, no statusNote/lastVerified change.",
       "start": {
         "lat": 19.4229704,
         "lng": -99.1756764,
@@ -7626,9 +7626,12 @@
       "signupUrl": "https://www.asdeporte.com/evento/10ma-edicio-n-la-gran-carrera-fin-de-an-o-toluca-2026-y8d/inscripcion",
       "sourceUrl": "https://www.asdeporte.com/evento/10ma-edicio-n-la-gran-carrera-fin-de-an-o-toluca-2026-y8d/datos-del-evento",
       "confidence": "high",
+      "status": "ok",
+      "statusNote": "Confirmed for Dec 27, 2026 via Asdeporte: same venue, 07:30 start, registration open.",
       "notes": "Year-end race with 6.5K and 13K and over $67,000 MXN in prize money. From $350 MXN.",
       "notesEs": "Carrera de fin de año con 6.5K y 13K y más de $67,000 MXN en premios. Desde $350 MXN.",
-      "sourceNotes": "Organizer name not stated (contact pavigue@outlook.com, same as Jonnatan Morales/Cruz Roja). Coords 19.2849387,-99.6762522.",
+      "lastVerified": "2026-12-21",
+      "sourceNotes": "Organizer name not stated (contact pavigue@outlook.com, same as Jonnatan Morales/Cruz Roja). Coords 19.2849387,-99.6762522. Re-checked 2026-12-21: Asdeporte datos-del-evento confirms date/time/venue unchanged, inscripcion page active (now shows $450 MXN / $405 Plus, vs. $350 MXN in notes — price drift not corrected per sweep scope, flagging for a future data pass). Web search for pospuesto/cancelado/aviso found nothing relevant.",
       "start": {
         "lat": 19.2849387,
         "lng": -99.6762522,
@@ -7984,9 +7987,12 @@
       "signupUrl": "https://carrerasmexico.com/registro/carrera-san-silvestre-hercules-2026",
       "sourceUrl": "https://carrerasmexico.com/registro/carrera-san-silvestre-hercules-2026",
       "confidence": "high",
+      "status": "ok",
+      "statusNote": "Confirmed for Dec 27, 2026 via Carreras México and Tri Tour: same venue, 07:55/08:00 starts, registration open through Dec 25.",
       "notes": "Last race of the year, 'La última y nos vamos'. 5.4 km starts 07:55, 10.4 km at 08:00. $325 MXN in October, $350 from Nov 1 to Dec 26 (plus fees). Cap of 500. Kit pickup Sat Dec 26, 10:00-16:00 at the venue.",
       "notesEs": "La última carrera del año, 'La última y nos vamos'. Salida de 5.4 km a las 07:55 y de 10.4 km a las 08:00. $325 MXN en octubre y $350 del 1 de noviembre al 26 de diciembre (más cargos). Cupo de 500. Entrega de kits el sábado 26 de diciembre, de 10:00 a 16:00, en la sede.",
-      "sourceNotes": "Carreras México registration page (open) and Tri Tour (tritour.org/eventos/carrera-san-silvestre-hercules-2026) and Runera all agree. Organizer name not stated on fetched pages."
+      "lastVerified": "2026-12-21",
+      "sourceNotes": "Carreras México registration page (open) and Tri Tour (tritour.org/eventos/carrera-san-silvestre-hercules-2026) and Runera all agree. Organizer name not stated on fetched pages. Re-checked 2026-12-21: both sites still show Dec 27, La Purísima venue, registration open ($350 MXN, closes Dec 25 per Carreras México; convocatoria on Tri Tour says Dec 26 or sellout — minor source conflict, Carreras México's own deadline kept as better-evidenced). No cancellation/postponement signal found via web search."
     },
     {
       "id": "serial-atletico-delegacional-de-tijuana-2026-etapa-9",
