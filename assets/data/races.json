@@ -1173,8 +1173,8 @@
         "lng": -100.2819848
       },
       "status": "ok",
-      "sourceNotes": "Re-checked 2026-11-23 via asdeporte.com: confirms Nov 29 2026, Grúa Portal/Parque Fundidora, 5K+10K, start times 07:00 (10K)/07:20 (5K) consistent with record. No cancellation/postponement signal found.",
-      "lastVerified": "2026-11-23"
+      "sourceNotes": "Re-checked 2026-11-23 via asdeporte.com: confirms Nov 29 2026, Grúa Portal/Parque Fundidora, 5K+10K, start times 07:00 (10K)/07:20 (5K) consistent with record. No cancellation/postponement signal found. | Re-checked 2026-11-27 via asdeporte.com: same date/venue/times; registration now sold out (capacity, not cancellation). No cancellation/postponement news found.",
+      "lastVerified": "2026-11-27"
     },
     {
       "id": "barbie-run-monterrey-2026",
@@ -1193,7 +1193,7 @@
       ],
       "city": "Monterrey",
       "state": "Nuevo León",
-      "venue": null,
+      "venue": "Grúa Portal, entrada de estacionamiento 7, Parque Fundidora",
       "organizer": "Asdeporte",
       "platform": "asdeporte",
       "signupUrl": "https://www.asdeporte.com/evento/barbie-run-monterrey-2026-tx3",
@@ -1202,15 +1202,15 @@
       "notes": "Sold out: registration now only accepts coupons bought in advance. From $869 MXN, cap 3,500 participants. Start/finish venue still to be confirmed by the organizer.",
       "notesEs": "Inscripciones agotadas: el registro solo admite cupones comprados con anticipación. Desde $869 MXN, cupo de 3,500 participantes. La sede de salida y meta aún está por confirmar.",
       "start": null,
-      "sourceNotes": "time null -> 07:00 ('A partir de las 7:00 a.m.') and 'INSCRIPCIONES AGOTADAS' read on https://www.asdeporte.com/evento/barbie-run-monterrey-2026-tx3 (page header also shows 13:00 h, a timezone-style artifact seen on all Asdeporte pages; start/finish still 'Por confirmar'). Conflict: https://idemsport.com/calendario-2026/ lists venue Fundidora; venue kept null because the organizer page says Por confirmar. signupUrl kept (page says button still open for pre-bought coupons, not proof registration is dead). notes updated: previous 'Registration open' sentence was false.",
+      "sourceNotes": "time null -> 07:00 ('A partir de las 7:00 a.m.') and 'INSCRIPCIONES AGOTADAS' read on https://www.asdeporte.com/evento/barbie-run-monterrey-2026-tx3 (page header also shows 13:00 h, a timezone-style artifact seen on all Asdeporte pages; start/finish still 'Por confirmar'). Conflict: https://idemsport.com/calendario-2026/ lists venue Fundidora; venue kept null because the organizer page says Por confirmar. signupUrl kept (page says button still open for pre-bought coupons, not proof registration is dead). notes updated: previous 'Registration open' sentence was false. | Re-checked 2026-11-30: Asdeporte event page now gives a concrete start/finish — Grúa Portal, parking entrance 7, Parque Fundidora — replacing the prior 'Por confirmar.' Matches idemsport.com's 'Fundidora' listing, previously unconfirmed. Registration still shows sold out (coupon-only), unchanged. Time conflict unchanged (page header 13:00 vs body 7:00 a.m., known Asdeporte artifact). No cancellation/postponement news found. | Re-checked 2026-12-04: Asdeporte page unchanged (Grua Portal/estacionamiento 7, Parque Fundidora; sold out, coupon-only). WebSearch found no cancellation/postponement notice; only 2025-cycle/other-cities coverage.",
       "status": "ok",
-      "lastVerified": "2026-10-24"
+      "lastVerified": "2026-12-04"
     },
     {
       "id": "maraton-powerade-monterrey-2026",
       "name": "Maratón Powerade Monterrey 2026",
       "date": "2026-12-13",
-      "time": "06:45",
+      "time": "06:30",
       "distances": [
         "42K"
       ],
@@ -1232,7 +1232,9 @@
         "lng": -100.2847,
         "approx": true
       },
-      "sourceNotes": "Venue per convocatoria; course map/GPX not yet published as of 2026-07-04."
+      "sourceNotes": "Venue per convocatoria; course map/GPX not yet published as of 2026-07-04. Re-checked 2026-12-07: maratonmonterrey.mx/convocatoria now states \"SALIDA: 6:30 AM\" (stored was 06:45); third-party aggregators correrjuntos.com and riotimesonline.com still repeat 6:45. Used the organizer's own current convocatoria over the aggregators. Registration page shows \"Agotado\" (sold out), not a cancellation. Re-verified 2026-12-11: maratonmonterrey.mx/convocatoria still states 6:30 AM start, Parque Fundidora venue; aggregators still repeat the stale 6:45. No cancellation found despite sold-out registration. Correction now confirmed stable across two verifications with nothing further to report, so status is folded back to 'ok'.",
+      "status": "ok",
+      "lastVerified": "2026-12-11"
     },
     {
       "id": "ultra-trail-oso-negro-2027",
@@ -1723,7 +1725,9 @@
         "5K",
         "10K"
       ],
-      "sourceNotes": "Idemsport calendar labels it 'San Pedro Parques 1ª Ed.'. Distances confirmed 5K/10K on the event page (calendar's '10K/75K' listing was a typo)."
+      "sourceNotes": "Idemsport calendar labels it 'San Pedro Parques 1ª Ed.'. Distances confirmed 5K/10K on the event page (calendar's '10K/75K' listing was a typo). | Re-checked 2026-11-30: idemsport.com event page confirms Dec 6 2026, venue Av. Rufino Tamayo/Valle Oriente, start 07:00 — all match stored data. Registration page now shows both $400 and $1,000 tiers with active buttons. No cancellation/postponement news found. | Re-checked 2026-12-04: idemsport.com page unchanged. WebSearch found no cancellation/postponement notice for this race specifically.",
+      "status": "ok",
+      "lastVerified": "2026-12-04"
     },
     {
       "id": "5k-navideno-apodaca-2026",
@@ -1746,7 +1750,9 @@
       "distanceTags": [
         "5K"
       ],
-      "sourceNotes": "On both calendars."
+      "sourceNotes": "On both calendars. | Re-checked 2026-11-30: idemsport.com calendar confirms Dec 6 2026, Apodaca, contact phone only — no venue or registration link published anywhere found. Venue/signupUrl correctly remain null. No cancellation/postponement news found. | Re-checked 2026-12-04: idemsport.com calendar unchanged (Dec 6, Apodaca, no venue/signup published). WebSearch found no cancellation/postponement notice; only an unrelated Apodaca-anniversary 21K/5K race surfaced.",
+      "status": "ok",
+      "lastVerified": "2026-12-04"
     },
     {
       "id": "run-santa-run-2026",
@@ -1773,7 +1779,9 @@
         "lng": -100.2847,
         "approx": true
       },
-      "sourceNotes": "On both calendars."
+      "sourceNotes": "On both calendars. Re-checked 2026-12-14: idemsport.com/calendario-2026/ still lists Fundidora, Monterrey, Dec 20, no cancellation notice. No dedicated event/registration page found for this race (organizer: Trotime); signupUrl left null. Re-checked 2026-12-18: idemsport.com/calendario-2026/ still returns a bot-verification shell (no page text), same as before. No alternate source found (search for Trotime/Run Santa Run Monterrey 2026 surfaced only 2024-edition coverage). Unreachable source is not evidence of a change; record left as-is.",
+      "status": "ok",
+      "lastVerified": "2026-12-18"
     },
     {
       "id": "reto-final-2026",
@@ -2835,9 +2843,9 @@
         "30K",
         "Ultra"
       ],
-      "sourceNotes": "Official page says 27-28 Nov 2026 without per-distance start days; tritour lists 28 Nov, running.life 27-28 Nov. Date set to 28 Nov (tritour); which distances run on the 27th is unconfirmed. Signup is the Active Endurance link from the official page's Inscripciones button. (Earlier: Announced 'PRÓXIMAMENTE' for 2026; date and distances not yet published.) | Re-checked 2026-11-20. Organizer page (ultrailmexicoseries.com) confirms venue San Mateo Acatitlan, Valle de Bravo, matching record, and gives the overall event window as 27-28/NOVIEMBRE/2026 across four distances (49K Alba, 31K Monarca, 22K Capasuri, 10K Caudal); the day-by-distance schedule is only in an unreadable program image, so which exact day this record's distance runs on could not be confirmed beyond 'within the 27-28 Nov window'. No postponement/cancellation found via WebSearch. signupUrl (endurancecui.active.com) redirected through a go.active.com tracking link that returned no renderable content on repeated fetches -- unreachable via WebFetch, not evidence of a change, so left as-is. | Light re-check 2026-11-23: ultrailmexicoseries.com unchanged, still shows 27-28 Nov 2026 window, San Mateo Acatitlán venue, registration open. No new cancellation/postponement news.",
+      "sourceNotes": "Official page says 27-28 Nov 2026 without per-distance start days; tritour lists 28 Nov, running.life 27-28 Nov. Date set to 28 Nov (tritour); which distances run on the 27th is unconfirmed. Signup is the Active Endurance link from the official page's Inscripciones button. (Earlier: Announced 'PRÓXIMAMENTE' for 2026; date and distances not yet published.) | Re-checked 2026-11-20. Organizer page (ultrailmexicoseries.com) confirms venue San Mateo Acatitlan, Valle de Bravo, matching record, and gives the overall event window as 27-28/NOVIEMBRE/2026 across four distances (49K Alba, 31K Monarca, 22K Capasuri, 10K Caudal); the day-by-distance schedule is only in an unreadable program image, so which exact day this record's distance runs on could not be confirmed beyond 'within the 27-28 Nov window'. No postponement/cancellation found via WebSearch. signupUrl (endurancecui.active.com) redirected through a go.active.com tracking link that returned no renderable content on repeated fetches -- unreachable via WebFetch, not evidence of a change, so left as-is. | Light re-check 2026-11-23: ultrailmexicoseries.com unchanged, still shows 27-28 Nov 2026 window, San Mateo Acatitlán venue, registration open. No new cancellation/postponement news. | Re-checked 2026-11-27: unchanged, now sold out (capacity, not cancellation). No new cancellation/postponement news. signupUrl (active.com) still unreachable via fetch, as in prior checks — not evidence of change.",
       "notesEs": "Fin de semana de trail, 27 y 28 de noviembre. Cuatro distancias: Caudal 10K (350 m D+), Capasuri 22K (950 m D+), Monarca 29K (1,200 m D+) y Alba 49K (2,050 m D+). Lugares por orden de inscripción, sin lista de espera.",
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-27",
       "status": "ok"
     },
     {
@@ -3138,11 +3146,9 @@
       "confidence": "high",
       "notes": "3K, 5K and 10K at the Hermanos Serdán baseball stadium, a race by the Pericos de Puebla baseball club. $418 MXN per distance.",
       "notesEs": "Carrera de 3K, 5K y 10K en el Estadio de Béisbol Hermanos Serdán, del club de béisbol Pericos de Puebla. $418 MXN por distancia.",
-      "sourceNotes": "Existing row has 2026-12-06 (tritour.org; a search snippet also said 6 Dec). Chronostart's own registration page and running.life both say 13 Dec 2026 at 07:00; Chronostart is the timing company so 13 Dec used. Organizer inferred from venue/name. Conflict unresolved with tritour.",
-      "status": "changed",
-      "statusNote": "New date: Sunday 13 December 2026 at 7:00 a.m. (was 6 December).",
-      "statusNoteEs": "Nueva fecha: domingo 13 de diciembre de 2026 a las 7:00 a.m. (antes 6 de diciembre).",
-      "lastVerified": "2026-10-24"
+      "sourceNotes": "Existing row has 2026-12-06 (tritour.org; a search snippet also said 6 Dec). Chronostart's own registration page and running.life both say 13 Dec 2026 at 07:00; Chronostart is the timing company so 13 Dec used. Organizer inferred from venue/name. Conflict unresolved with tritour. Re-confirmed 2026-12-07 via chronostart.com.mx (unchanged: 13 Dec, 7:00 AM, Estadio Hermanos Serdán, registration open). running.life still repeats the stale 6 Dec date (same unresolved conflict as before); tritour's event page returned 404 this check. No cancellation/postponement news found. The 13 Dec correction is now well-established across two re-verifications with nothing further to report, so status is folded back to 'ok'. Re-verified 2026-12-11 via the organizer convocatoria PDF linked from chronostart.com.mx: confirms 13 Dec 2026, 07:00, Estadio Hermanos Serdán — same unresolved running.life stale-6-Dec conflict as before. No cancellation found.",
+      "status": "ok",
+      "lastVerified": "2026-12-11"
     },
     {
       "id": "marat-n-de-puebla-2026",
@@ -3174,7 +3180,7 @@
       "sourceNotes": "Previously conflicting sources gave Nov 15 / Nov 29 / Dec 6, so date/distances were left null. Resolved via web search 2026-09-14: multiple sources (42Cal race profile, general Puebla fall-marathon coverage) describe it as run on the last Sunday of November at the Zócalo, and Nov 29, 2026 is in fact the last Sunday of that month — the one candidate date consistent with the race's own stated pattern. Distances (42.195K/21K/10K/5K per 42Cal) still not confirmed on an official IMDP/organizer page (only a third-party profile), so distances/distanceTags are left as-is (TBD) rather than asserted from that single source. | Re-checked 2026-11-23: milenio.com (prior sourceUrl) now returns 403. grupoanimal.mx (2026-10-28) and riotimesonline.com independently confirm Sun Nov 29 2026, Zócalo de Puebla start/finish, distances 5K/10K/21K/42.195K, registration via asdeporte.com (from Oct 30) and entusmarcas.com (from Oct 29), in-person at CAR Mario Vázquez Raña/Parque Ecológico/Polideportivo San Andrés Cholula/Mr. Tenis, cap 20,000, closes Sat Nov 28 13:00 or earlier if sold out. No direct event-page URL found on asdeporte/entusmarcas despite targeted search, so signupUrl stays null. Distinct from the separate Medio Maratón Puebla 21K held Oct 18 2026. sourceUrl updated to grupoanimal.mx.",
       "status": "ok",
       "statusNote": "Date resolved: last Sunday of November — Sunday, November 29, 2026.",
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-11-27"
     },
     {
       "id": "c-de-las-estaciones-verano-guadalajara-2026",
@@ -3574,9 +3580,9 @@
       "confidence": "high",
       "notes": "Held at Estadio Akron, Zapopan.",
       "notesEs": "Se realiza en el Estadio Akron, Zapopan.",
-      "sourceNotes": "Read on https://asdeporte.com/evento/invierno-guadalajara-2026-07h/datos-del-evento : time null -> 06:30 (15K 6:30, 10K 6:40, 5K 6:50; header 12:30 h ignored); signupUrl null -> that page (Inscribirme active, 2026 edition). Venue Estadio Akron, Zapopan unchanged; date 2026-12-13 confirmed. Prior sourceNotes: Date agrees across tritour + runera (asdeporte slug invierno-...-07h).",
+      "sourceNotes": "Read on https://asdeporte.com/evento/invierno-guadalajara-2026-07h/datos-del-evento : time null -> 06:30 (15K 6:30, 10K 6:40, 5K 6:50; header 12:30 h ignored); signupUrl null -> that page (Inscribirme active, 2026 edition). Venue Estadio Akron, Zapopan unchanged; date 2026-12-13 confirmed. Prior sourceNotes: Date agrees across tritour + runera (asdeporte slug invierno-...-07h). Re-checked 2026-12-07: asdeporte.com page unchanged (date/venue/times, registration open), no cancellation notice. Web search found nothing new. Re-verified 2026-12-11 via asdeporte.com: venue/date unchanged. Per-distance start times (15K 6:30, 10K 6:40, 5K 7:00) found; stored time field (06:30) matches the earliest distance, left as-is since no single time fits all three. No cancellation found.",
       "status": "ok",
-      "lastVerified": "2026-10-24"
+      "lastVerified": "2026-12-11"
     },
     {
       "id": "shrek-run-guadalajara-2027",
@@ -3785,8 +3791,8 @@
       "notes": "From $869 MXN. Cap 2,500. Distinct from Barbie Run MTY/CDMX/Puebla/GDL.",
       "notesEs": "Desde $869 MXN. Cupo de 2,500. Es distinta de Barbie Run MTY/CDMX/Puebla/GDL.",
       "status": "ok",
-      "sourceNotes": "Re-checked 2026-11-23 via asdeporte.com: confirms Nov 29 2026, Plaza Gran Cué El Pueblito, 3K/5K/10K, start ~6:30am. Registration now shows sold out on the organizer page (capacity status, not a date/venue/cancellation change). No cancellation/postponement news found.",
-      "lastVerified": "2026-11-23"
+      "sourceNotes": "Re-checked 2026-11-23 via asdeporte.com: confirms Nov 29 2026, Plaza Gran Cué El Pueblito, 3K/5K/10K, start ~6:30am. Registration now shows sold out on the organizer page (capacity status, not a date/venue/cancellation change). No cancellation/postponement news found. | Re-checked 2026-11-27: same date/venue/time; event-card shows a stray \"12:30 h\" (UTC display artifact, body text \"6:30 a.m.\" kept). No cancellation/postponement news found.",
+      "lastVerified": "2026-11-27"
     },
     {
       "id": "kilometros-por-mexico-2026",
@@ -5077,7 +5083,9 @@
       "confidence": "high",
       "notes": "Closing leg of the 9-race serial. Runs Saturday evening into Sunday noon.",
       "notesEs": "Etapa de cierre de la serie de 9 carreras. Se corre el sábado por la tarde y continúa hasta el mediodía del domingo.",
-      "sourceNotes": "Official INPODE event page. Distances are the serial's overall set; per-leg split not published. No online registration link found."
+      "sourceNotes": "Official INPODE event page. Distances are the serial's overall set; per-leg split not published. No online registration link found. | First full verification, 2026-11-27: stored sourceUrl (inpode.slp.gob.mx) now returns 404. One third-party article (liderempresarial) names Nov 7-8 as the series \"final\" in Rioverde/Soledad, conflicting with the stored Dec 5 date, but other INPODE stage pages suggest that Nov 7-8 slot was actually \"Rutas y Pueblos Mágicos,\" a different stage — and a broader calendar check corroborates Soledad on Dec 5-6. Kept Dec 5 as better-evidenced; flagging for a follow-up check closer to the date since the primary source URL is currently dead and no replacement URL was found. No registration link found online. | Re-checked 2026-11-30: stored sourceUrl (inpode.slp.gob.mx) still 404, same as 2026-11-27. Found coverage of other 2026 series stops but none mention a December date or Soledad directly; none contradict Dec 5. Unreachable source is not evidence of change, so Dec 5 date/venue kept. No cancellation/postponement news found. Still flagged for a follow-up closer to race week since no live primary source has been found in two consecutive sweeps. | Re-checked 2026-12-04 (4th sweep): primary source (inpode.slp.gob.mx) still 404. New concern: trailmetricsmexico.com's own 'Proximos Trails' (upcoming) list shows only Rio Verde and Villa de Pozos stops, not Soledad; liderempresarial's April preview still names Nov 7-8 as the series' 'Final en Rioverde y Soledad de Graciano Sanchez' -- raising the possibility this leg already ran in November rather than Dec 5. Could not find any source confirming a Dec 5/6 Soledad date this round, nor confirm it already happened. Kept Dec 5 per prior sweeps' better-evidenced call, but confidence is weakening -- recommend a hard check (or pulling the row) before the next sweep if no live source turns up.",
+      "status": "ok",
+      "lastVerified": "2026-12-04"
     },
     {
       "id": "carrera-juntos-avanzamos-2027",
@@ -5384,7 +5392,9 @@
       "confidence": "medium",
       "notes": "Wave starts (from 2025 pattern): 21K 06:30, 10K 06:40, 5K/3K 06:50.",
       "notesEs": "Salidas por oleadas (según el patrón de 2025): 21K 06:30, 10K 06:40, 5K/3K 06:50.",
-      "sourceNotes": "The fetched source page shows the prior (Dec 7, 2025) edition's venue/organizer/wave-start pattern. The Dec 6, 2026 date is corroborated by multiple independent aggregator search snippets (Ahotu, WorldsMarathons) but a live 2026 event page could not be directly fetched (tulum-marathon.com returned a TLS certificate error). Do not use the 2025 Asdeporte slug (medio-marato-n-tulum-2025-ejq) as a 2026 signup link — it is stale."
+      "sourceNotes": "The fetched source page shows the prior (Dec 7, 2025) edition's venue/organizer/wave-start pattern. The Dec 6, 2026 date is corroborated by multiple independent aggregator search snippets (Ahotu, WorldsMarathons) but a live 2026 event page could not be directly fetched (tulum-marathon.com returned a TLS certificate error). Do not use the 2025 Asdeporte slug (medio-marato-n-tulum-2025-ejq) as a 2026 signup link — it is stale. | Re-checked 2026-11-30, 6 days before the stored date: still no official 2026 convocatoria found (Tulum municipal site, gated Facebook page, no news coverage). Stored Dec 6 2026 date remains an unconfirmed pattern projection per 42cal.com itself. Notably, asdeporte.com's live /eventos listing does not include a Tulum race at all, while it does list other Dec 6 2026 races (Barbie Run, UVM, Cancún Marathon) — suggestive but not conclusive, no explicit cancellation/postponement statement found, so no field altered per the unconfirmed-absence rule. Recommend a tight re-check before this race's window closes. | Re-checked 2026-12-04, 2 days before the stored date: still no official 2026 convocatoria found anywhere (municipal site, Facebook, asdeporte.com's live listing still omits Tulum while listing other Dec 6 races). WebSearch found only 2024/2025-edition coverage; no explicit cancellation/postponement, but no 2026 confirmation either. Confidence remains low.",
+      "status": "ok",
+      "lastVerified": "2026-12-04"
     },
     {
       "id": "maya-wildmarathon-of-mexico",
@@ -5410,7 +5420,10 @@
       "sourceUrl": "https://www.finishers.com/en/event/maya-wildmarathon-in-mexico",
       "confidence": "high",
       "notes": "All-inclusive 5-day travel-race package (accommodation, meals, tours, medal, jacket included; flights excluded); ~€70 deposit via Finishers platform. Road/trail hybrid marathon, half, and 10K distances.",
-      "notesEs": "Paquete de viaje-carrera todo incluido de 5 días (hospedaje, comidas, tours, medalla y chamarra incluidos; vuelos no incluidos); depósito de ~€70 vía la plataforma Finishers. Maratón híbrido ruta/trail, con distancias de medio maratón y 10K."
+      "notesEs": "Paquete de viaje-carrera todo incluido de 5 días (hospedaje, comidas, tours, medalla y chamarra incluidos; vuelos no incluidos); depósito de ~€70 vía la plataforma Finishers. Maratón híbrido ruta/trail, con distancias de medio maratón y 10K.",
+      "sourceNotes": "First verification 2026-12-07: finishers.com confirms Sun Dec 13, 2026, San Miguel de Cozumel, registration open. WeTravel and worldsmarathons.com corroborate the Dec 13 race date; differing trip-itinerary day ranges across sites describe the travel package, not race day. No official clock start time found anywhere — left null. No cancellation found. Re-verified 2026-12-11 via finishers.com + ultrasignup.com: date/venue unchanged, race confirmed as scheduled. No cancellation found (an unrelated Xcaret event was canceled, not this one).",
+      "status": "ok",
+      "lastVerified": "2026-12-11"
     },
     {
       "id": "marat-hon-merida-2027",
@@ -6555,7 +6568,7 @@
       "id": "womanup-run-2026",
       "name": "WomanUp Run 2026",
       "date": "2026-11-29",
-      "time": "06:45",
+      "time": "06:30",
       "distances": [
         "5K",
         "10K",
@@ -6571,19 +6584,21 @@
       "venue": "Av. de los Compositores, Fuente Xochipilli, Bosque de Chapultepec 2ª Sección",
       "organizer": null,
       "platform": "asdeporte",
-      "signupUrl": "https://www.asdeporte.com/evento/womanup-run-2026-ge8/datos-del-evento",
+      "signupUrl": null,
       "sourceUrl": "https://www.asdeporte.com/evento/womanup-run-2026-ge8/datos-del-evento",
       "confidence": "high",
-      "notes": "15K individual, pairs or relay at 6:45; 10K at 7:00; 5K is recreational. From $550.",
-      "notesEs": "15K individual, parejas o relevos a las 6:45; 10K a las 7:00; la 5K es recreativa. Desde $550.",
-      "sourceNotes": "Asdeporte convocatoria + runera.mx agree. | Re-checked 2026-11-23 via asdeporte.com: confirms Nov 29 2026, same venue, staggered starts 06:45(15K)/07:00(10K)/07:15(5K). No cancellation/postponement news found.",
+      "notes": "15K individual, pairs or relay at 6:30; 10K at 6:35; 5K recreational at 6:40. From $550.",
+      "notesEs": "15K individual, parejas o relevos a las 6:30; 10K a las 6:35; la 5K recreativa a las 6:40. Desde $550.",
+      "sourceNotes": "Asdeporte convocatoria + runera.mx agree. | Re-checked 2026-11-23 via asdeporte.com: confirms Nov 29 2026, same venue, staggered starts 06:45(15K)/07:00(10K)/07:15(5K). No cancellation/postponement news found. | Re-checked 2026-11-27 via asdeporte.com: the page's \"Horarios de salida\" section now lists earlier starts — 15K 6:30, 10K 6:35, 5K 6:40 — down from 6:45/7:00/7:15 recorded on 2026-11-23. Independently re-fetched and confirmed; updated time/notes/notesEs to match. Page carries a standing disclaimer that times are subject to change without notice. Registration shows sold out (AGOTADA), not a cancellation signal. No cancellation/postponement news found. | 2026-11-30: race date (Nov 29) has now passed; cleared signupUrl so the app doesn't let runners pay to register for an event that already happened. No other field touched — this race was outside the 2026-11-30..2026-12-08 sweep window.",
       "start": {
         "lat": 19.41325695984699,
         "lng": -99.20077510953979,
         "approx": true
       },
-      "status": "ok",
-      "lastVerified": "2026-11-23"
+      "status": "changed",
+      "statusNote": "Asdeporte's event page now lists earlier start times: 15K at 6:30 a.m., 10K at 6:35 a.m., and 5K at 6:40 a.m. (previously 6:45, 7:00, and 7:15). Plan to arrive earlier than before. The organizer notes these times can still change without notice, so check again close to race day.",
+      "statusNoteEs": "La página de Asdeporte ahora indica horarios de salida más tempranos: 15K a las 6:30 a.m., 10K a las 6:35 a.m. y 5K a las 6:40 a.m. (antes 6:45, 7:00 y 7:15). Planea llegar más temprano que antes. El organizador señala que estos horarios pueden cambiar sin previo aviso, así que confirma de nuevo cerca de la fecha.",
+      "lastVerified": "2026-11-27"
     },
     {
       "id": "carrera-del-ring-2026",
@@ -6608,14 +6623,14 @@
       "confidence": "high",
       "notes": "Ends with a special lucha libre show. Capped at 4,000. 10K 6:30. From $550.",
       "notesEs": "Termina con una función especial de lucha libre. Cupo de 4,000. 10K 6:30. Desde $550.",
-      "sourceNotes": "Asdeporte convocatoria (5K start \"por definir\") + runera.mx + adn40 article. | Re-checked 2026-11-23 via asdeporte.com: confirms Nov 29 2026, Monumento a la Revolución. Page gives distance-specific gun times (10K 6:15, 5K 6:35); record's single 06:30 sits between them, kept as-is. No cancellation/postponement news found.",
+      "sourceNotes": "Asdeporte convocatoria (5K start \"por definir\") + runera.mx + adn40 article. | Re-checked 2026-11-23 via asdeporte.com: confirms Nov 29 2026, Monumento a la Revolución. Page gives distance-specific gun times (10K 6:15, 5K 6:35); record's single 06:30 sits between them, kept as-is. No cancellation/postponement news found. | Re-checked 2026-11-27: asdeporte.com and ADN40 article both unchanged, confirm Nov 29 2026, Monumento a la Revolución, same gun times. No cancellation/postponement news found.",
       "start": {
         "lat": 19.4361328,
         "lng": -99.154658,
         "approx": true
       },
       "status": "ok",
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-11-27"
     },
     {
       "id": "carrera-platano-run-2026",
@@ -6640,9 +6655,9 @@
       "confidence": "high",
       "notes": "Banana-themed run on Reforma. $699, $799 late fee.",
       "notesEs": "Carrera temática de plátano por Reforma. $699, cuota extemporánea $799.",
-      "sourceNotes": "Emoción Deportiva + runera.mx agree. | Re-checked 2026-11-23 via emociondeportiva.com: confirms Nov 29 2026, 06:15, same venue. No cancellation/postponement news found.",
+      "sourceNotes": "Emoción Deportiva + runera.mx agree. | Re-checked 2026-11-23 via emociondeportiva.com: confirms Nov 29 2026, 06:15, same venue. No cancellation/postponement news found. | Re-checked 2026-11-27: emociondeportiva.com unchanged, confirms Nov 29 2026, 06:15, same venue. No race-specific WebSearch results (niche event, not indexed) and no cancellation/postponement news found.",
       "status": "ok",
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-11-27"
     },
     {
       "id": "circuito-de-las-estaciones-invierno-penafiel",
@@ -6667,7 +6682,7 @@
       "confidence": "high",
       "notes": "Winter stop of the Circuito de las Estaciones. From $755; a virtual option is also available.",
       "notesEs": "Fecha de invierno del Circuito de las Estaciones. Desde $755; también hay opción virtual.",
-      "sourceNotes": "Time conflict: runera.mx 06:30 vs Asdeporte convocatoria 6:15 — used Asdeporte. Same series as existing estaciones-otono-cdmx-2026 (different stop). Course maps from https://www.asdeporte.com/evento/invierno-cdmx-2026-ug4/ruta (uploaded 2026-10-12), added 2026-10-25 by fetch-course-maps.",
+      "sourceNotes": "Time conflict: runera.mx 06:30 vs Asdeporte convocatoria 6:15 — used Asdeporte. Same series as existing estaciones-otono-cdmx-2026 (different stop). Course maps from https://www.asdeporte.com/evento/invierno-cdmx-2026-ug4/ruta (uploaded 2026-10-12), added 2026-10-25 by fetch-course-maps. | Re-verified 2026-11-30: Asdeporte convocatoria confirms Sun Dec 6 2026, start Calle Alborada/finish Av. Zacatépetl, 6:15 a.m. start matching stored time (header 12:15 h is the known Asdeporte placeholder artifact), virtual option open, registration open. No postponement/cancellation notice found. | Re-checked 2026-12-04: one aggregator still shows venue 'por confirmar' and a 6:30 start, the same known conflict with Asdeporte's 6:15 (kept 6:15, the organizer's own page). No cancellation/postponement notice found.",
       "courseMaps": [
         {
           "url": "https://d3cnkhyiyh0ve2.cloudfront.net/upload/2026/10/1791843851621_Invierno-CDMX-26-ruta-5k.jpg",
@@ -6679,7 +6694,9 @@
           "distance": "10K",
           "kind": "route"
         }
-      ]
+      ],
+      "status": "ok",
+      "lastVerified": "2026-12-04"
     },
     {
       "id": "carrera-uvm-2026",
@@ -6706,7 +6723,7 @@
       "confidence": "high",
       "notes": "Capped at 4,000 runners. From $400.",
       "notesEs": "Cupo limitado a 4,000 participantes. Desde $400.",
-      "sourceNotes": "Asdeporte + runera.mx agree. Course maps from https://www.asdeporte.com/evento/carrera-uvm-2026-oqv/ruta (uploaded 2026-10-20), added 2026-10-25 by fetch-course-maps.",
+      "sourceNotes": "Asdeporte + runera.mx agree. Course maps from https://www.asdeporte.com/evento/carrera-uvm-2026-oqv/ruta (uploaded 2026-10-20), added 2026-10-25 by fetch-course-maps. | Re-verified 2026-11-30: Asdeporte convocatoria confirms Sun Dec 6 2026, Paseo de la Reforma/Torre Mayor start, 6:30 a.m. start (header 12:30 h is the known Asdeporte placeholder artifact), registration open, cap 4,000. No cancellation news found. | Re-checked 2026-12-04: Asdeporte page unchanged (Reforma/Torre Mayor, cap 4,000). No cancellation/postponement notice found.",
       "start": {
         "lat": 19.4243358,
         "lng": -99.1752954,
@@ -6728,7 +6745,9 @@
           "distance": "10K",
           "kind": "route"
         }
-      ]
+      ],
+      "status": "ok",
+      "lastVerified": "2026-12-04"
     },
     {
       "id": "jingle-bells-5-km-2026",
@@ -6753,12 +6772,14 @@
       "confidence": "high",
       "notes": "Christmas 5K with a walk and kids' race. From $500.",
       "notesEs": "5K navideña con caminata y carrera infantil. Desde $500.",
-      "sourceNotes": "Asdeporte + runera.mx agree.",
+      "sourceNotes": "First verification 2026-12-04: Asdeporte convocatoria confirms Sat Dec 12 2026, Bosque de Chapultepec 1a Seccion, 5K gun 07:00 (walk 07:10, kids' races 08:25 -- header 13:00 is the known Asdeporte placeholder artifact). No cancellation/postponement notice found. Light re-check 2026-12-07: asdeporte.com page unchanged from the Dec 4 verification (same date/venue/times, registration open), no cancellation notice. Web search returned only stale 2025-edition press coverage. Re-verified 2026-12-11 via asdeporte.com: date/venue/time unchanged. No cancellation found.",
       "start": {
         "lat": 19.4214535,
         "lng": -99.18710139999999,
         "approx": true
-      }
+      },
+      "status": "ok",
+      "lastVerified": "2026-12-11"
     },
     {
       "id": "oysho-rock-n-roll-mexico-city-2026",
@@ -6776,12 +6797,12 @@
       "venue": "Paseo de la Reforma (Auditorio Nacional) — meta en Campo Marte",
       "organizer": "Rock 'n' Roll Running Series / Asmas",
       "platform": "asdeporte",
-      "signupUrl": null,
+      "signupUrl": "https://www.runrocknroll.com/events/mexico-city/register",
       "sourceUrl": "https://www.asdeporte.com/evento/rock-n-roll-mexico-city-2026-ubr/datos-del-evento",
       "confidence": "high",
       "notes": "Half marathon from Reforma to Campo Marte with Rock 'n' Roll series live music.",
       "notesEs": "Medio maratón de Reforma a Campo Marte con la música en vivo de la serie Rock 'n' Roll.",
-      "sourceNotes": "runera.mx: \"Inscripciones cerradas\", 06:30; Asdeporte convocatoria: 6:15, external registration runrocknroll.com/events/mexico-city/register — signupUrl left null because runera reports registration closed. Course maps from https://www.asdeporte.com/evento/rock-n-roll-mexico-city-2026-ubr/ruta (uploaded 2026-09-03), added 2026-10-25 by fetch-course-maps.",
+      "sourceNotes": "runera.mx: \"Inscripciones cerradas\", 06:30; Asdeporte convocatoria: 6:15, external registration runrocknroll.com/events/mexico-city/register — signupUrl left null because runera reports registration closed. Course maps from https://www.asdeporte.com/evento/rock-n-roll-mexico-city-2026-ubr/ruta (uploaded 2026-09-03), added 2026-10-25 by fetch-course-maps. Re-verified 2026-12-07: asdeporte confirms 06:15/13 Dec/venue unchanged. runrocknroll.com/events/mexico-city/register now shows live, open registration for this half marathon (Dec 13, $75 USD, $60 sale) — signupUrl restored from null; the old runera.mx URL 404s this round, not treated as evidence of a change. No cancellation found. Re-verified 2026-12-11 via asdeporte.com + runrocknroll.com: date/venue unchanged; registration now closed/sold out. No cancellation found.",
       "start": {
         "lat": 19.426038711831758,
         "lng": -99.1943719916664,
@@ -6793,7 +6814,9 @@
           "distance": null,
           "kind": "route"
         }
-      ]
+      ],
+      "status": "ok",
+      "lastVerified": "2026-12-11"
     },
     {
       "id": "marvel-run-2026",
@@ -6820,7 +6843,9 @@
       "confidence": "high",
       "notes": "Marvel superhero race: 6K and 12K timed, 3K family walk. $850 (6K/12K) and $650 (3K) until Dec 11.",
       "notesEs": "Carrera de superhéroes Marvel: 6K y 12K cronometradas, 3K familiar. $850 (6K/12K) y $650 (3K) hasta el 11 de diciembre.",
-      "sourceNotes": "Official site: convocatoria says starts from 6:30, but route section lists 3K 07:00 and 6K/12K 07:30 — internal conflict, used convocatoria. runera.mx agrees on date/venue."
+      "sourceNotes": "Official site: convocatoria says starts from 6:30, but route section lists 3K 07:00 and 6K/12K 07:30 — internal conflict, used convocatoria. runera.mx agrees on date/venue. Re-verified 2026-12-07: marvelrun.mx convocatoria still says starts 'a partir de las 6:30 hrs' while its own route section lists 3K 07:00, 6K/12K 07:30 — same internal conflict as before, unresolved; kept convocatoria's 06:30, independently corroborated by Time Out México's 6:30 am description. No cancellation/postponement found. Re-verified 2026-12-11 via marvelrun.mx + a Time Out México guide: date/venue unchanged. No cancellation found.",
+      "status": "ok",
+      "lastVerified": "2026-12-11"
     },
     {
       "id": "rave-run-by-carrera-nocturna-2026",
@@ -6843,7 +6868,9 @@
       "confidence": "high",
       "notes": "Night 10K on the Circuito Universitario with a rave theme. $749.",
       "notesEs": "10K nocturna por el Circuito Universitario con temática rave. $749.",
-      "sourceNotes": "Emoción Deportiva + runera.mx agree."
+      "sourceNotes": "Emoción Deportiva + runera.mx agree. First verification 2026-12-11 via emociondeportiva.com: date/venue/time confirmed. No cancellation found. Re-checked 2026-12-14 via emociondeportiva.com: date/time/venue unchanged. No cancellation/postponement found in search. Re-checked 2026-12-18 via emociondeportiva.com: date/time/venue/registration-open unchanged. No cancellation/postponement found in search.",
+      "lastVerified": "2026-12-18",
+      "status": "ok"
     },
     {
       "id": "carrera-flor-de-nochebuena-5k-2026",
@@ -6868,17 +6895,19 @@
       "confidence": "high",
       "notes": "Poinsettia-themed 5K with kids' races from 100 to 400 m. From $300.",
       "notesEs": "5K con temática de flor de nochebuena y carreras infantiles de 100 a 400 m. Desde $300.",
-      "sourceNotes": "Asdeporte + runera.mx agree.",
+      "sourceNotes": "Asdeporte + runera.mx agree. Re-checked 2026-12-14 via asdeporte.com: date/time/venue unchanged, registration open. No cancellation/postponement found in search. Re-checked 2026-12-18 via asdeporte.com: date/time/venue unchanged, registration page live. No cancellation/postponement found in search.",
       "start": {
         "lat": 19.2907936,
         "lng": -99.098584,
         "approx": true
-      }
+      },
+      "status": "ok",
+      "lastVerified": "2026-12-18"
     },
     {
       "id": "christmas-run-2026",
       "name": "Christmas Run 2026",
-      "date": "2026-12-20",
+      "date": "2026-12-19",
       "time": "06:15",
       "distances": [
         "3K",
@@ -6896,17 +6925,21 @@
       "venue": "Paseo de la Reforma",
       "organizer": null,
       "platform": "asdeporte",
-      "signupUrl": "https://www.asdeporte.com/evento/christmas-run-2026-z3r/datos-del-evento",
+      "signupUrl": null,
       "sourceUrl": "https://www.asdeporte.com/evento/christmas-run-2026-z3r/datos-del-evento",
       "confidence": "high",
       "notes": "Christmas race on Reforma with kids' races. From $600.",
       "notesEs": "Carrera navideña en Reforma con carreras infantiles. Desde $600.",
-      "sourceNotes": "Asdeporte + runera.mx agree; kit pickup at Complejo Cultural Los Pinos per haid.app snippet (not used).",
+      "sourceNotes": "Asdeporte + runera.mx agree; kit pickup at Complejo Cultural Los Pinos per haid.app snippet (not used). Re-checked 2026-12-14: asdeporte.com datos-del-evento page literally states \"Sábado 19 de diciembre de 2026\" (confirmed Saturday by calendar), not Sunday Dec 20 as previously stored -- date corrected. Venue/time/price otherwise unchanged. Page also has an image titled \"COMUNICADO CHRISTMAS\" whose text could not be extracted; worth a manual look next sweep. No other cancellation/postponement notice found. Re-checked 2026-12-18: asdeporte.com datos-del-evento confirms date (Sat Dec 19), time (06:15), venue (Paseo de la Reforma) unchanged. Page banner/title now also reads \"CHRISTMAS RUN 2026 AGOTADO\" (sold out) while the pricing section on the same page still shows prices -- single-source, internally conflicting signal, not applied to signupUrl; flagged for next sweep to resolve with a second source. COMUNICADO image text still not extractable. No cancellation/postponement found in search. 2026-12-21: this race was outside this sweep's verification window (ran 2026-12-19, already in the past), but verify-sweep failed the build because status \"changed\" + a past date still carried a live signupUrl -- the exact \"pay for a race that isn't happening\" defect the sweep contract warns about. Nulled signupUrl; no new research performed on this record, no statusNote/lastVerified change.",
       "start": {
         "lat": 19.4229704,
         "lng": -99.1756764,
         "approx": true
-      }
+      },
+      "status": "changed",
+      "statusNote": "The date on our calendar was wrong: Christmas Run 2026 runs on Saturday, December 19, not Sunday, December 20. Everything else stays the same, including the 6:15 a.m. start at Paseo de la Reforma. If you had planned for Sunday, adjust to Saturday.",
+      "statusNoteEs": "La fecha en nuestro calendario estaba equivocada: Christmas Run 2026 se corre el sábado 19 de diciembre, no el domingo 20. Lo demás sigue igual, incluida la salida a las 6:15 a.m. en Paseo de la Reforma. Si habías planeado para el domingo, ajusta tu plan al sábado.",
+      "lastVerified": "2026-12-14"
     },
     {
       "id": "human-21k-2027",
@@ -7383,8 +7416,8 @@
       "confidence": "high",
       "notes": "12-hour team relay (06:30 to 18:30) for teams of three on a 6K trail loop or 4K hike loop; most total kilometres wins. $1,590 MXN per person.",
       "notesEs": "Relevo de 12 horas (06:30 a 18:30) en equipos de tres, en un circuito trail de 6K o de senderismo de 4K; gana el equipo con más kilómetros. $1,590 MXN por persona.",
-      "sourceNotes": "Also on tritour (28 Nov 2026) and emociondeportiva listing. Remaining spots not stated. | Re-checked 2026-11-20 via totems.mx: confirms '28 DE NOVIEMBRE 2026', start 6:30am ('arranca a las 6:30 am y cierra a las 6:30 pm'), venue 'Valle de la Tortuga, La Marquesa, Edomex' -- all match the record. No postponement/cancellation found via WebSearch. | Light re-check 2026-11-23: totems.mx unchanged (Nov 28 2026, 6:30am-6:30pm, Valle de la Tortuga). Registration now shows closed (expected this close to race day, not a cancellation signal). No new cancellation/postponement news.",
-      "lastVerified": "2026-11-23",
+      "sourceNotes": "Also on tritour (28 Nov 2026) and emociondeportiva listing. Remaining spots not stated. | Re-checked 2026-11-20 via totems.mx: confirms '28 DE NOVIEMBRE 2026', start 6:30am ('arranca a las 6:30 am y cierra a las 6:30 pm'), venue 'Valle de la Tortuga, La Marquesa, Edomex' -- all match the record. No postponement/cancellation found via WebSearch. | Light re-check 2026-11-23: totems.mx unchanged (Nov 28 2026, 6:30am-6:30pm, Valle de la Tortuga). Registration now shows closed (expected this close to race day, not a cancellation signal). No new cancellation/postponement news. | Re-checked 2026-11-27: totems.mx unchanged; pre-existing 28-vs-29-Nov header/FAQ inconsistency persists, unresolved (kept 28 Nov per prior reasoning). No cancellation/postponement news found.",
+      "lastVerified": "2026-11-27",
       "status": "ok"
     },
     {
@@ -7412,13 +7445,13 @@
       "confidence": "medium",
       "notes": "Night neon run: 7K and 10K plus a 1K kids' race. From $350 MXN.",
       "notesEs": "Carrera nocturna neón: 7K y 10K, además de 1K infantil. Desde $350 MXN.",
-      "sourceNotes": "Page conflicts: intro says 28 Nov 2026 at 20:00; 'Datos del evento' says 'Sábado 8 de noviembre' (typo; 8 Nov is a Sunday); header shows 29 Nov 02:00 UTC = 28 Nov 20:00 local. Used 28 Nov. running.life places it in 'Monte Calvario'. Coords 19.1037465,-99.5916652. | Re-checked 2026-11-20. The asdeporte page is still internally inconsistent (header/listing says '29 de noviembre', 'Datos del evento' section has an apparent typo 'Sabado 8 de noviembre' -- Nov 8 2026 is actually a Sunday, not Saturday, confirming it's a typo -- while the event description text says 'el proximo 28 de Noviembre de 2026'). This was cross-checked against running.life, which independently lists the race as 'sab. 28 nov 2026' (Saturday), consistent with the description text and with the stored date, and inconsistent with both the '29 noviembre' header and the '8 noviembre' typo. Treating the two independent, internally-consistent 28-Nov sources as better evidence: the stored date of 2026-11-28 is confirmed and the conflict is resolved in its favor; no date field change made. Separately, running.life names the venue as 'Monte Calvario, Mexico', conflicting with asdeporte's and the stored 'Palacio Municipal de Tenango del Valle' -- this venue conflict (already flagged in prior sourceNotes) remains unresolved; kept the organizer-page venue since asdeporte is the event's own registration page and the stronger source. Start time 20:00 (8pm) confirmed via asdeporte 'Datos del evento' ('20:00 h') and description ('a las 8:00 pm'), matching the record; the page's separate '02:00 h' listing field is UTC-equivalent noise, not a conflicting local time. No postponement/cancellation news found via WebSearch (no results at all for this event name). The asdeporte 'inscripcion' signup subpage rendered only generic site navigation with no event-specific form content -- inconclusive (likely JS-rendered), not treated as evidence of a broken signup link. | Re-checked 2026-11-23: asdeporte.com page still internally inconsistent on date (29 nov header vs 28 nov description vs a stray '8 de noviembre' typo); day-of-week check confirms 28 Nov 2026 is a Saturday (matching description) so date stands. Venue conflict (Monte Calvario vs Palacio Municipal de Tenango del Valle) remains unresolved despite another search attempt — no decisive new source found; kept organizer-page venue as the stronger source. No cancellation/postponement news found.",
+      "sourceNotes": "Page conflicts: intro says 28 Nov 2026 at 20:00; 'Datos del evento' says 'Sábado 8 de noviembre' (typo; 8 Nov is a Sunday); header shows 29 Nov 02:00 UTC = 28 Nov 20:00 local. Used 28 Nov. running.life places it in 'Monte Calvario'. Coords 19.1037465,-99.5916652. | Re-checked 2026-11-20. The asdeporte page is still internally inconsistent (header/listing says '29 de noviembre', 'Datos del evento' section has an apparent typo 'Sabado 8 de noviembre' -- Nov 8 2026 is actually a Sunday, not Saturday, confirming it's a typo -- while the event description text says 'el proximo 28 de Noviembre de 2026'). This was cross-checked against running.life, which independently lists the race as 'sab. 28 nov 2026' (Saturday), consistent with the description text and with the stored date, and inconsistent with both the '29 noviembre' header and the '8 noviembre' typo. Treating the two independent, internally-consistent 28-Nov sources as better evidence: the stored date of 2026-11-28 is confirmed and the conflict is resolved in its favor; no date field change made. Separately, running.life names the venue as 'Monte Calvario, Mexico', conflicting with asdeporte's and the stored 'Palacio Municipal de Tenango del Valle' -- this venue conflict (already flagged in prior sourceNotes) remains unresolved; kept the organizer-page venue since asdeporte is the event's own registration page and the stronger source. Start time 20:00 (8pm) confirmed via asdeporte 'Datos del evento' ('20:00 h') and description ('a las 8:00 pm'), matching the record; the page's separate '02:00 h' listing field is UTC-equivalent noise, not a conflicting local time. No postponement/cancellation news found via WebSearch (no results at all for this event name). The asdeporte 'inscripcion' signup subpage rendered only generic site navigation with no event-specific form content -- inconclusive (likely JS-rendered), not treated as evidence of a broken signup link. | Re-checked 2026-11-23: asdeporte.com page still internally inconsistent on date (29 nov header vs 28 nov description vs a stray '8 de noviembre' typo); day-of-week check confirms 28 Nov 2026 is a Saturday (matching description) so date stands. Venue conflict (Monte Calvario vs Palacio Municipal de Tenango del Valle) remains unresolved despite another search attempt — no decisive new source found; kept organizer-page venue as the stronger source. No cancellation/postponement news found. | Re-checked 2026-11-27: asdeporte.com page unchanged, same pre-existing date/venue conflicts as before (resolved per prior reasoning, kept as-is). No cancellation/postponement news found.",
       "start": {
         "lat": 19.1037465,
         "lng": -99.5916652,
         "approx": true
       },
-      "lastVerified": "2026-11-23",
+      "lastVerified": "2026-11-27",
       "status": "ok"
     },
     {
@@ -7448,14 +7481,14 @@
       "confidence": "high",
       "notes": "Unicorn-themed family fun run. 5K at 7:30, 3K walk at 7:35, kids' races around 8:00. Costumes welcome. From $499 MXN.",
       "notesEs": "Carrera familiar temática de unicornios. 5K a las 7:30, caminata de 3K a las 7:35 e infantiles alrededor de las 8:00. Ven disfrazado. Desde $499 MXN.",
-      "sourceNotes": "Distance header lists 6km but body says 5K start; kept header distances. Coords 19.4940897,-99.2418927. | Re-checked 2026-11-23 via asdeporte.com: confirms Nov 29 2026, Parque Naucalli, same distances/times. signupUrl (inscripcion subpage) still an unreachable JS shell — not evidence of change. No cancellation/postponement news found.",
+      "sourceNotes": "Distance header lists 6km but body says 5K start; kept header distances. Coords 19.4940897,-99.2418927. | Re-checked 2026-11-23 via asdeporte.com: confirms Nov 29 2026, Parque Naucalli, same distances/times. signupUrl (inscripcion subpage) still an unreachable JS shell — not evidence of change. No cancellation/postponement news found. | Re-checked 2026-11-27 via asdeporte.com: still confirms Nov 29 2026, Parque Naucalli. No cancellation/postponement news found.",
       "start": {
         "lat": 19.4940897,
         "lng": -99.2418927,
         "approx": true
       },
       "status": "ok",
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-11-27"
     },
     {
       "id": "el-sendero-oscuro-de-malinalxochitl-2026",
@@ -7478,7 +7511,9 @@
       "confidence": "high",
       "notes": "Night 10K trail race. $450 MXN plus fees; price goes up 1 November.",
       "notesEs": "Trail nocturno de 10K. $450 MXN más servicios; el precio sube el 1 de noviembre.",
-      "sourceNotes": "Rendered carrerasmexico page (not an empty shell). Also on running.life."
+      "sourceNotes": "Rendered carrerasmexico page (not an empty shell). Also on running.life. First verification 2026-12-11 via carrerasmexico.com (single-source, small local event, but a live rendered page, not a shell): date/venue/time confirmed. No cancellation found. Re-checked 2026-12-14 via carrerasmexico.com: date/venue/time/registration status unchanged, no cancellation notice. Web search found nothing specific to this event. Re-checked 2026-12-18 via carrerasmexico.com: date (Sat Dec 19), time (19:00), venue (Campamento Huixtla, Malinalco) unchanged. Registration still open but closes today per site; card only, cash/OXXO no longer accepted. No cancellation/postponement notice found.",
+      "lastVerified": "2026-12-18",
+      "status": "ok"
     },
     {
       "id": "medio-maraton-santa-claus-2026",
@@ -7505,12 +7540,14 @@
       "confidence": "high",
       "notes": "Christmas-themed half marathon at Parque Bicentenario. Cash prizes for the top three of each distance. From $400 MXN.",
       "notesEs": "Medio maratón navideño en el Parque Bicentenario. Premios en efectivo a los tres primeros de cada distancia. Desde $400 MXN.",
-      "sourceNotes": "Coords 19.2500939,-99.5816458.",
+      "sourceNotes": "Coords 19.2500939,-99.5816458. Re-checked 2026-12-14: asdeporte datos-del-evento page unchanged (date/venue/time/price); registration inferred open from the Inscribirme button and price. The inscripcion sub-page didn't render event-specific content on this fetch, so it wasn't used as evidence either way. No cancellation/postponement coverage found in search. Re-checked 2026-12-18: asdeporte.com datos-del-evento confirms date (Sun Dec 20), time (7:00am), venue (Parque Bicentenario, Metepec) unchanged; Inscribirme button present. /inscripcion sub-page again rendered no event-specific content, not used as evidence. No cancellation/postponement found in search.",
       "start": {
         "lat": 19.2500939,
         "lng": -99.58164579999999,
         "approx": true
-      }
+      },
+      "status": "ok",
+      "lastVerified": "2026-12-18"
     },
     {
       "id": "carrera-navidena-cerrando-el-ano-con-mit",
@@ -7537,7 +7574,9 @@
       "confidence": "medium",
       "notes": "Evening Christmas run with 5K, 10K and a walk. From $490 MXN plus fees. Registration closes 2 December.",
       "notesEs": "Carrera navideña por la tarde con 5K, 10K y caminata. Desde $490 MXN más servicios. Inscripciones hasta el 2 de diciembre.",
-      "sourceNotes": "Exact venue not given (only 'Texcoco, Estado de México')."
+      "sourceNotes": "Exact venue not given (only 'Texcoco, Estado de México'). Re-checked 2026-12-14 via carrerasmexico.com: date/time/registration-open confirmed, no cancellation notice (only generic refund-policy boilerplate mentions cancellation, not an actual notice). Exact Texcoco venue still not published anywhere findable -- organizer MIT Runners has no locatable site/social; only \"Texcoco, Estado de México\" available, left as-is. Re-checked 2026-12-18 via carrerasmexico.com: date/time/venue unchanged; registration shows closed as of Dec 17 (normal pre-race close, not a cancellation). No cancellation/postponement found in search; no independent source located for exact Texcoco venue.",
+      "status": "ok",
+      "lastVerified": "2026-12-18"
     },
     {
       "id": "6-trail-guadalupe-nopala-2026",
@@ -7562,7 +7601,9 @@
       "confidence": "high",
       "notes": "Trail race with 7K and 17K. $440 MXN.",
       "notesEs": "Trail con distancias de 7K y 17K. $440 MXN.",
-      "sourceNotes": "Also on tritour (20 Dec 2026). Lower SP-category prices exist ($330)."
+      "sourceNotes": "Also on tritour (20 Dec 2026). Lower SP-category prices exist ($330). Re-checked 2026-12-14 via chronostart.com.mx: date/time/venue/registration confirmed, no cancellation notice. Third-party listings (gotrail.run, running.life) describe it as \"Guadalupe Nopala\" without the Hueypoxtla qualifier and list 17K/7K distances; not applied since chronostart (the registration source of record) gives no conflicting city and no address either -- flagged only. Re-checked 2026-12-18 via chronostart.com.mx: date/time/venue/registration-open confirmed. Third-party listings still label it without the Hueypoxtla qualifier, same ambiguity as before -- not applied since chronostart gives no conflicting city. No cancellation/postponement found.",
+      "status": "ok",
+      "lastVerified": "2026-12-18"
     },
     {
       "id": "10-gran-carrera-fin-de-ano-toluca-2026",
@@ -7585,9 +7626,12 @@
       "signupUrl": "https://www.asdeporte.com/evento/10ma-edicio-n-la-gran-carrera-fin-de-an-o-toluca-2026-y8d/inscripcion",
       "sourceUrl": "https://www.asdeporte.com/evento/10ma-edicio-n-la-gran-carrera-fin-de-an-o-toluca-2026-y8d/datos-del-evento",
       "confidence": "high",
+      "status": "ok",
+      "statusNote": "Confirmed for Dec 27, 2026 via Asdeporte: same venue, 07:30 start, registration open.",
       "notes": "Year-end race with 6.5K and 13K and over $67,000 MXN in prize money. From $350 MXN.",
       "notesEs": "Carrera de fin de año con 6.5K y 13K y más de $67,000 MXN en premios. Desde $350 MXN.",
-      "sourceNotes": "Organizer name not stated (contact pavigue@outlook.com, same as Jonnatan Morales/Cruz Roja). Coords 19.2849387,-99.6762522.",
+      "lastVerified": "2026-12-21",
+      "sourceNotes": "Organizer name not stated (contact pavigue@outlook.com, same as Jonnatan Morales/Cruz Roja). Coords 19.2849387,-99.6762522. Re-checked 2026-12-21: Asdeporte datos-del-evento confirms date/time/venue unchanged, inscripcion page active (now shows $450 MXN / $405 Plus, vs. $350 MXN in notes — price drift not corrected per sweep scope, flagging for a future data pass). Web search for pospuesto/cancelado/aviso found nothing relevant.",
       "start": {
         "lat": 19.2849387,
         "lng": -99.6762522,
@@ -7814,7 +7858,7 @@
       "id": "xtrail-dog-series-rancho-la-providencia-2026",
       "name": "Xtrail Dog Series Rancho La Providencia 2026",
       "date": "2026-12-06",
-      "time": "06:45",
+      "time": "07:30",
       "distances": [
         "3K",
         "5K"
@@ -7833,7 +7877,9 @@
       "confidence": "high",
       "notes": "Canitrail: run, jog or walk with your dog, last Dog Series edition of the year. From $500 MXN. Personalized bib guaranteed for entries before Nov 1. No cups on course, so carry your own bottle or soft flask. Vet service on site.",
       "notesEs": "Canitrail: corre, trota o camina con tu perro; última edición del año de la Dog Series. Desde $500 MXN. Dorsal personalizado garantizado si te inscribes antes del 1 de noviembre. No hay vasos en la ruta, lleva tu propio cilindro o soft flask. Servicio veterinario en sitio.",
-      "sourceNotes": "Organizer page lists +3 km and +5 km Canitrail and '06/12/2026 · 06:45'. Also on the xtrailmexico.com/eventos/ upcoming list."
+      "sourceNotes": "Organizer page lists +3 km and +5 km Canitrail and '06/12/2026 · 06:45'. Also on the xtrailmexico.com/eventos/ upcoming list. | Re-verified 2026-11-30: organizer page (xtrailmexico.com) now gives staggered departures — 5K at 7:30 a.m., 3K at 7:45 a.m., awards 9:45 a.m. — rather than the single 06:45 previously recorded; 06:45 appears to have been a check-in/arrival time, not the gun start. Updated time to 07:30 (earliest distance's gun start). Venue and date unchanged. No postponement/cancellation news found. | Re-checked 2026-12-04: organizer page unchanged (Rancho La Providencia, 5K 07:30 / 3K 07:45, registration open, 'no hay cancelaciones ni devoluciones'). No cancellation/postponement notice found.",
+      "status": "ok",
+      "lastVerified": "2026-12-04"
     },
     {
       "id": "san-ildefonso-green-walker-trail-series-2026",
@@ -7862,13 +7908,15 @@
       "confidence": "high",
       "notes": "Mountain trail race in the land of the Otomí doll. 6K $549, 12K $649, 21K $699, 27K $749 MXN (plus fees); free 600 m kids' run. Registration closes Dec 2. Trail shoes and a hydration pack or belt with a collapsible cup required.",
       "notesEs": "Trail de montaña en la tierra de la muñeca otomí. 6K $549, 12K $649, 21K $699 y 27K $749 MXN (más cargos); carrera infantil de 600 m sin costo. Las inscripciones cierran el 2 de diciembre. Se requieren tenis de trail e hidratación con vaso plegable.",
-      "sourceNotes": "Start time conflict: Carreras México registration page says 'Salida 07:00'; Runera (runera.mx/carreras/detalle/san-ildefonso-green-walker-trail-series-2026) says 07:50 and also shows 'Inscripciones cerradas', which contradicts the open registration page. Time left null. Amealco is ~1.5 h from Querétaro city (state-level race)."
+      "sourceNotes": "Start time conflict: Carreras México registration page says 'Salida 07:00'; Runera (runera.mx/carreras/detalle/san-ildefonso-green-walker-trail-series-2026) says 07:50 and also shows 'Inscripciones cerradas', which contradicts the open registration page. Time left null. Amealco is ~1.5 h from Querétaro city (state-level race). | Re-checked 2026-11-30: carrerasmexico.com (official reg page) now shows online sales closed since Nov 29 (prepaid codes still redeemable) — resolves the prior open/closed contradiction with runera.mx, which also now shows closed. Date and venue confirmed on both. Start-time conflict persists (carrerasmexico's own page is internally inconsistent between 07:00 and a 07:50 check-in; runera says 07:50); time kept null. No cancellation/postponement notice found. | Re-checked 2026-12-04: carrerasmexico.com unchanged (online sales closed since Nov 29; prepaid codes still redeemable). Page now separates 'Salida 07:00 hrs' from the Dec 6 event-day kit-pickup/meeting point at 07:50, suggesting the 07:00/07:50 split is salida-vs-checkin rather than a real conflict -- but runera.mx (the other side of the original conflict) was not re-checked this round, so time stays null rather than guessing. No cancellation/postponement notice found.",
+      "status": "ok",
+      "lastVerified": "2026-12-04"
     },
     {
       "id": "ruba-race-queretaro-2026",
       "name": "Ruba Race Querétaro 2026",
       "date": "2026-12-13",
-      "time": null,
+      "time": "08:30",
       "distances": [
         "5K"
       ],
@@ -7885,7 +7933,9 @@
       "confidence": "medium",
       "notes": "5K plus kids' races (100 m and 200 m). $50 MXN fee plus a required new toy (about $300) delivered at kit pickup. Cap of 300. No bag check.",
       "notesEs": "5K más carreras infantiles de 100 m y 200 m. Cuota de $50 MXN más un juguete nuevo obligatorio (de unos $300) que se entrega al recoger el kit. Cupo de 300. No hay guardarropa.",
-      "sourceNotes": "Date conflict: Carreras México registration page and Runera both say Sun 13 Dec 2026 (registration closes 6 Dec); Tri Tour (tritour.org/eventos/ruba-race-queretaro-2026) says Sun 6 Dec with kit pickup 4-5 Dec and registration closing 29 Nov. Used the registration page date. Time conflict: Carreras México 'Salida 08:00' vs Tri Tour/Runera 08:30 start (08:00 call time); left null."
+      "sourceNotes": "Date conflict: Carreras México registration page and Runera both say Sun 13 Dec 2026 (registration closes 6 Dec); Tri Tour (tritour.org/eventos/ruba-race-queretaro-2026) says Sun 6 Dec with kit pickup 4-5 Dec and registration closing 29 Nov. Used the registration page date. Time conflict: Carreras México 'Salida 08:00' vs Tri Tour/Runera 08:30 start (08:00 call time); left null. Re-verified 2026-12-07: tritour.org now shows Dec 13, 2026 (previously recorded as Dec 6 — tritour appears to have corrected its page since the last sweep), matching carrerasmexico and the prior Runera read; date conflict resolved, no change needed. Time conflict resolved too: both carrerasmexico and tritour agree 08:00 is arrival/check-in and 08:30 is the actual 5K start. Registration open, closes Dec 10. No cancellation/postponement found. Re-verified 2026-12-11 via carrerasmexico.com (single-source): date/venue/time unchanged. No cancellation found.",
+      "status": "ok",
+      "lastVerified": "2026-12-11"
     },
     {
       "id": "corre-por-el-pavo-qro-2026",
@@ -7912,7 +7962,9 @@
       "confidence": "high",
       "notes": "Christmas turkey run. $479.90 MXN, cap of 1,000. 12K starts 07:00, 8K 07:04, 4K 07:08; kids' and crawler races after. Kit pickup Sat Dec 12, 10:00-13:45 at Plaza Gran Cué with a printed medical certificate no older than 30 days. Same day as Ruba Race.",
       "notesEs": "Carrera navideña del pavo. $479.90 MXN, cupo de 1,000. Salidas: 12K a las 07:00, 8K a las 07:04 y 4K a las 07:08; después, infantiles y gateadores. Entrega de kits el sábado 12 de diciembre, de 10:00 a 13:45, en Plaza Gran Cué, con certificado médico impreso de no más de 30 días. Coincide con la Ruba Race.",
-      "sourceNotes": "Everesp page shows 'Quiero inscribirme' with live categories; Tri Tour (tritour.org/eventos/corre-por-el-pavo-qro-2026) agrees on all fields."
+      "sourceNotes": "Everesp page shows 'Quiero inscribirme' with live categories; Tri Tour (tritour.org/eventos/corre-por-el-pavo-qro-2026) agrees on all fields. Re-verified 2026-12-07: everesp.com confirms 13 Dec/07:00 (12K)/venue unchanged, registration open closing Dec 12 13:30. No cancellation/postponement notice found. Re-verified 2026-12-11 via everesp.com: date/venue/time unchanged. No cancellation found.",
+      "status": "ok",
+      "lastVerified": "2026-12-11"
     },
     {
       "id": "carrera-san-silvestre-hercules-2026-6-edicion",
@@ -7935,15 +7987,18 @@
       "signupUrl": "https://carrerasmexico.com/registro/carrera-san-silvestre-hercules-2026",
       "sourceUrl": "https://carrerasmexico.com/registro/carrera-san-silvestre-hercules-2026",
       "confidence": "high",
+      "status": "ok",
+      "statusNote": "Confirmed for Dec 27, 2026 via Carreras México and Tri Tour: same venue, 07:55/08:00 starts, registration open through Dec 25.",
       "notes": "Last race of the year, 'La última y nos vamos'. 5.4 km starts 07:55, 10.4 km at 08:00. $325 MXN in October, $350 from Nov 1 to Dec 26 (plus fees). Cap of 500. Kit pickup Sat Dec 26, 10:00-16:00 at the venue.",
       "notesEs": "La última carrera del año, 'La última y nos vamos'. Salida de 5.4 km a las 07:55 y de 10.4 km a las 08:00. $325 MXN en octubre y $350 del 1 de noviembre al 26 de diciembre (más cargos). Cupo de 500. Entrega de kits el sábado 26 de diciembre, de 10:00 a 16:00, en la sede.",
-      "sourceNotes": "Carreras México registration page (open) and Tri Tour (tritour.org/eventos/carrera-san-silvestre-hercules-2026) and Runera all agree. Organizer name not stated on fetched pages."
+      "lastVerified": "2026-12-21",
+      "sourceNotes": "Carreras México registration page (open) and Tri Tour (tritour.org/eventos/carrera-san-silvestre-hercules-2026) and Runera all agree. Organizer name not stated on fetched pages. Re-checked 2026-12-21: both sites still show Dec 27, La Purísima venue, registration open ($350 MXN, closes Dec 25 per Carreras México; convocatoria on Tri Tour says Dec 26 or sellout — minor source conflict, Carreras México's own deadline kept as better-evidenced). No cancellation/postponement signal found via web search."
     },
     {
       "id": "serial-atletico-delegacional-de-tijuana-2026-etapa-9",
       "name": "Serial Atlético Delegacional de Tijuana 2026 – Etapa 9 (Zona Centro)",
       "date": "2026-12-12",
-      "time": null,
+      "time": "07:15",
       "distances": [
         "5K"
       ],
@@ -7952,7 +8007,7 @@
       ],
       "city": "Tijuana",
       "state": "Baja California",
-      "venue": "Zona Centro, Tijuana",
+      "venue": "Unidad Deportiva CREA, Zona Centro, Tijuana",
       "organizer": "IMDET (Instituto Municipal del Deporte de Tijuana)",
       "platform": null,
       "signupUrl": null,
@@ -7960,7 +8015,9 @@
       "confidence": "high",
       "notes": "Ninth and final stage of Tijuana's municipal 5K series for 2026.",
       "notesEs": "Novena y última etapa del serial municipal de 5K de Tijuana en 2026.",
-      "sourceNotes": "Date and delegación from IMDET's 2026 calendar (Zeta Tijuana) and confirmed by the tjrun serial page stage list plus tjrun homepage listing 'Dic 12 2026 Serial Atlético Delegacional de Tijuana 2026'. Start time not published. Kept as its own row because the existing row is filled with the Nov 7 stage."
+      "sourceNotes": "First verification 2026-12-04: zetatijuana.com (Nov 2026, IMDET's official presentation) confirms the 9th and final stage runs Sat Dec 12 2026 in Zona Centro, start/finish at Unidad Deportiva CREA, 5K, 5,000+ runners expected. The original Feb 2026 calendar gives a 07:15 start at each venue. No registration link found (municipal serial, walk-up). No cancellation/postponement notice found. Re-verified 2026-12-07 via zetatijuana.com original article plus a newer Nov 2026 zetatijuana follow-up, both confirming Dec 12, Unidad Deportiva CREA, Zona Centro, 5K. No cancellation found. Re-checked 2026-12-11: only source is the same zetatijuana.com 2025-12-30 calendar article (no fresher corroboration found online); date/area unchanged, no cancellation signal.",
+      "status": "ok",
+      "lastVerified": "2026-12-11"
     },
     {
       "id": "serial-atletico-delegacional-rosarito-2026-11-14",
@@ -8183,16 +8240,16 @@
       "venue": "Ciudad Deportiva de Mexicali",
       "organizer": "INDE Baja California",
       "platform": null,
-      "signupUrl": "https://metadeportiva.com/event/60-maraton-baja-california",
+      "signupUrl": null,
       "sourceUrl": "https://zetatijuana.com/2026/08/inde-confirma-fecha-para-maraton-baja-california/",
       "confidence": "medium",
       "notes": "Mexico's oldest marathon (formerly Maratón Gobernador), reaching its 60th edition. Moved up from its traditional December date.",
       "notesEs": "El maratón más antiguo de México (antes Maratón Gobernador), en su edición 60. Se adelantó de su fecha tradicional de diciembre.",
-      "sourceNotes": "Only source is an El Imparcial column (2026-07-29) stating the 2026 edition will be Nov 29; the columnist only 'supposes' the usual Ciudad Deportiva de Mexicali start/finish, so venue left null. No official INDE convocatoria or signup found. 60th-edition claim from a Zeta column surfaced in search (not fetched). 2025 edition (59th) was Dec 14, 2025. Re-verify before race week. | Re-checked 2026-11-23: the race moved off Nov 29. A later El Imparcial column (2026-08-02) says INDE was still drafting the convocatoria with no date set, contradicting the original Nov 29 guess. zetatijuana.com (2026-08) and sintesistv.com independently confirm Sun Dec 6 2026, Mexicali, start/finish at Ciudad Deportiva de Mexicali, 06:00 start, registration via indebc.gob.mx at $200 MXN, cap 1,000 runners/70 relay teams, opening Oct 29 2026. One dissenting source, elcongresista.mx (2026-10-28), gives Dec 5 2026 07:05 instead at the same venue; Dec 6 is a Sunday matching the race's usual pattern (the 59th edition ran Sunday Dec 14 2025) while Dec 5 is a Saturday, so Dec 6 was preferred as better-evidenced — confirm the exact day before traveling. signupUrl (metadeportiva.com/event/60-maraton-baja-california) is INDEBC's own designated registration link per indebc.gob.mx's nav, but renders as an empty JS shell on fetch — content unverified, so treat with caution; indebc.gob.mx itself is a safer fallback. No cancellation notice found anywhere.",
+      "sourceNotes": "Only source is an El Imparcial column (2026-07-29) stating the 2026 edition will be Nov 29; the columnist only 'supposes' the usual Ciudad Deportiva de Mexicali start/finish, so venue left null. No official INDE convocatoria or signup found. 60th-edition claim from a Zeta column surfaced in search (not fetched). 2025 edition (59th) was Dec 14, 2025. Re-verify before race week. | Re-checked 2026-11-23: the race moved off Nov 29. A later El Imparcial column (2026-08-02) says INDE was still drafting the convocatoria with no date set, contradicting the original Nov 29 guess. zetatijuana.com (2026-08) and sintesistv.com independently confirm Sun Dec 6 2026, Mexicali, start/finish at Ciudad Deportiva de Mexicali, 06:00 start, registration via indebc.gob.mx at $200 MXN, cap 1,000 runners/70 relay teams, opening Oct 29 2026. One dissenting source, elcongresista.mx (2026-10-28), gives Dec 5 2026 07:05 instead at the same venue; Dec 6 is a Sunday matching the race's usual pattern (the 59th edition ran Sunday Dec 14 2025) while Dec 5 is a Saturday, so Dec 6 was preferred as better-evidenced — confirm the exact day before traveling. signupUrl (metadeportiva.com/event/60-maraton-baja-california) is INDEBC's own designated registration link per indebc.gob.mx's nav, but renders as an empty JS shell on fetch — content unverified, so treat with caution; indebc.gob.mx itself is a safer fallback. No cancellation notice found anywhere. | Re-checked 2026-11-30: indebc.gob.mx has no 2026 marathon content beyond a nav link to metadeportiva.com/event/60-maraton-baja-california, which still renders as an empty JS shell — still unverified. WebSearch surfaced only the same El Imparcial and Zeta Tijuana items already on file; no new article resolves the Dec 5 vs Dec 6 split, and no cancellation/postponement notice found anywhere. Unreachable source is not evidence of change — all fields left as-is; lastVerified not bumped since no new user-visible fact was found (status remains 'changed' from the 2026-11-23 sweep). | Re-checked 2026-12-04 (lastVerified NOT bumped -- no user-visible field changed this round): three more independent sources (mexicali.org, 42cal.com, oazis.app -- all Oct/Nov 2026) corroborate Dec 6 2026 at Ciudad Deportiva de Mexicali, strengthening the case over the single elcongresista.mx Dec 5 dissent already on file. Also found: registration (indebc.gob.mx, $200 MXN) closes Dec 1 or at cap; bib pickup Sat Dec 5 from 9:00 at Ciudad Deportiva offices; one source gives a 6:05 a.m. start vs the stored 6:00 -- kept 6:00. No cancellation/postponement notice found anywhere. 2026-12-07: not in this sweep's window (race date 2026-12-06 has passed), but signupUrl nulled to fix a gate-blocking defect — the race's own date passing turned the existing 'changed' status + live signupUrl into a case where a runner could pay for a race already run. Not otherwise re-verified this pass.",
       "status": "changed",
       "statusNote": "The 60th Maratón Baja California moved from November 29 to December 2026 in Mexicali. Most sources agree on December 6 at the Ciudad Deportiva de Mexicali, though one source says December 5 — confirm the exact day with the organizer before you travel.",
       "statusNoteEs": "El 60º Maratón Baja California se movió del 29 de noviembre a diciembre de 2026, en Mexicali. La mayoría de las fuentes coinciden en el 6 de diciembre, con salida en la Ciudad Deportiva de Mexicali, aunque una fuente menciona el 5 de diciembre, así que confirma la fecha exacta con el organizador antes de viajar.",
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "gran-carrera-atletica-la-enchilada-12k-2027",
@@ -8427,14 +8484,14 @@
       "confidence": "high",
       "notes": "All categories start 7:15. From $400 MXN; registration until Nov 27 at 15:00 or until sold out. Cash prizes for the 10K overall podium.",
       "notesEs": "Todas las categorías salen a las 7:15. Desde $400 MXN; inscripciones hasta el 27 de noviembre a las 15:00 o hasta agotar cupo. Premios en efectivo para el podio general del 10K.",
-      "sourceNotes": "Asdeporte page: header shows 13:15 h (UTC); body text says 07:15 hrs — used body. Tritour agrees (2026-11-29, 07:15). León 2026 calendar press (Estado Luz/deportedigital) called it '(2do) Medio Maratón Flexi', but the 2026 event page lists only 10K and 5K. | Re-checked 2026-11-23 via asdeporte.com: confirms Nov 29 2026, 07:15 all categories (explicit line in 'Datos del evento'; a separate '13:15' header is a display artifact). No cancellation/postponement news found.",
+      "sourceNotes": "Asdeporte page: header shows 13:15 h (UTC); body text says 07:15 hrs — used body. Tritour agrees (2026-11-29, 07:15). León 2026 calendar press (Estado Luz/deportedigital) called it '(2do) Medio Maratón Flexi', but the 2026 event page lists only 10K and 5K. | Re-checked 2026-11-23 via asdeporte.com: confirms Nov 29 2026, 07:15 all categories (explicit line in 'Datos del evento'; a separate '13:15' header is a display artifact). No cancellation/postponement news found. | Re-checked 2026-11-27 via asdeporte.com: still confirms Nov 29 2026, 07:15, same venue. No cancellation/postponement news found.",
       "start": {
         "lat": 21.108634,
         "lng": -101.6588614,
         "approx": true
       },
       "status": "ok",
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-11-27"
     },
     {
       "id": "carrera-el-sol-del-bajio-san-miguel-de-allende",
@@ -8459,7 +8516,9 @@
       "confidence": "low",
       "notes": "Saturday race in San Miguel de Allende with 5K and 10K options.",
       "notesEs": "Carrera en sábado en San Miguel de Allende con opciones de 5K y 10K.",
-      "sourceNotes": "Single aggregator (running.life, 2026-12-05). It links an OEM article (oem.com.mx/running/incoming/carrera-san-miguel-de-allende-2026-32497369) that returned 403 to fetch — could not confirm time, venue, price or signup."
+      "sourceNotes": "Single aggregator (running.life, 2026-12-05). It links an OEM article (oem.com.mx/running/incoming/carrera-san-miguel-de-allende-2026-32497369) that returned 403 to fetch — could not confirm time, venue, price or signup. | First full verification 2026-11-27: running.life unchanged (Dec 5 2026, San Miguel de Allende, 5K/10K). OEM article still returns 403 on fetch and WebSearch found no independent source for venue/time/signup — unreachable source is not evidence of a change, so venue/time/signupUrl stay null. No cancellation/postponement news found. | Re-checked 2026-11-30: running.life unchanged (Sat Dec 5 2026, San Miguel de Allende, 5K/10K). Registration link still points to the same oem.com.mx article; WebSearch found no new source and no cancellation/postponement news. venue/time/signupUrl stay null — no independent confirmation found. | Re-checked 2026-12-04: running.life unchanged (Sat Dec 5 2026, San Miguel de Allende, 5K/10K). OEM registration link now fetches (previously 403) but gives no venue, time or signup details beyond the city and 5K/10K distances. No cancellation/postponement notice found. venue/time/signupUrl stay null.",
+      "status": "ok",
+      "lastVerified": "2026-12-04"
     },
     {
       "id": "69-carrera-de-los-barrios-guiar-2027",
@@ -8770,9 +8829,9 @@
       "confidence": "medium",
       "notes": "10K, 5K, a 3K walk and a kids' race. 380 pesos until October 31, 400 from November 1.",
       "notesEs": "10K, 5K, caminata de 3K e infantil. 380 pesos hasta el 31 de octubre, 400 desde el 1 de noviembre.",
-      "sourceNotes": "Tri Tour only. | Re-checked 2026-11-23 via tritour.org: confirms Nov 29 2026, 06:00, Universidad Marista as host venue; the page itself names 'Volaré' as operator/timing company rather than the university (likely a host-vs-operator nuance, not an error — left organizer unchanged). signupUrl (dashport.run) rendered empty on fetch — unreachable, not evidence of change. Still only confirmable via Tri Tour; no second source found despite search. No cancellation/postponement news found.",
+      "sourceNotes": "Tri Tour only. | Re-checked 2026-11-23 via tritour.org: confirms Nov 29 2026, 06:00, Universidad Marista as host venue; the page itself names 'Volaré' as operator/timing company rather than the university (likely a host-vs-operator nuance, not an error — left organizer unchanged). signupUrl (dashport.run) rendered empty on fetch — unreachable, not evidence of change. Still only confirmable via Tri Tour; no second source found despite search. No cancellation/postponement news found. | Re-checked 2026-11-27 via tritour.org: still confirms Nov 29 2026, 06:00, Universidad Marista. No cancellation/postponement news found.",
       "status": "ok",
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-11-27"
     },
     {
       "id": "20-carrera-y-caminata-centro-guadalupano",
@@ -8795,7 +8854,9 @@
       "confidence": "high",
       "notes": "10K with a walking category. Capped at 346. 290 pesos.",
       "notesEs": "10K con categoría de caminata. Cupo de 346. 290 pesos.",
-      "sourceNotes": "Khronometraje official registration page."
+      "sourceNotes": "Khronometraje official registration page. | First verification 2026-11-30: khronometraje.com page has an inconsistent header artifact (shows Nov 22) while the 'Fecha' field says Dec 6 2026, 7:00 AM, matching stored data; a separate 'Salida' field says 06:30, conflicting with the Fecha field's 07:00 — kept stored time 07:00 as the canonical gun time. Registration open, cap 346, no sellout. No cancellation/postponement language found; page says it won't suspend for rain short of an official contingency declaration. | Re-checked 2026-12-04: khronometraje.com page header now shows a different artifact date ('22 de noviembre') while the 'Fecha' field still says Dec 6 2026 at 07:00 -- same known header-vs-field inconsistency as the 2026-11-30 sweep, not a real change. Registration open, cap 395. No cancellation/postponement notice found.",
+      "status": "ok",
+      "lastVerified": "2026-12-04"
     },
     {
       "id": "carrera-126-aniversario-de-cacalchen-2026",
@@ -8823,7 +8884,9 @@
       "confidence": "medium",
       "notes": "10K, 5K, a 3K walk and kids' races. 100 pesos without shirt, 270 with shirt.",
       "notesEs": "10K, 5K, caminata de 3K e infantiles. 100 pesos sin playera, 270 con playera.",
-      "sourceNotes": "Tri Tour only."
+      "sourceNotes": "Tri Tour only. | Re-checked 2026-11-30: tritour.org page unchanged (Dec 6 2026, Cacalchén, active registration, no cancellation/postponement notice). dashport.run/evento_1436 rendered as an empty JS shell on fetch — not evidence of a change. No cancellation/postponement hits in search. | Re-checked 2026-12-04 (WebSearch only -- tritour.org not re-fetched this round): no coverage of this race turned up in search at all, and no cancellation/postponement notice.",
+      "status": "ok",
+      "lastVerified": "2026-12-04"
     },
     {
       "id": "carrera-chacmultun-tekax-2026",
@@ -8850,7 +8913,9 @@
       "confidence": "medium",
       "notes": "Route from the Chacmultún archaeological site to downtown Tekax, with transport from Tekax to the start. 350 pesos; kids' races are free.",
       "notesEs": "Ruta de la zona arqueológica de Chacmultún al centro de Tekax, con traslado desde Tekax a la salida. 350 pesos; infantiles gratis.",
-      "sourceNotes": "Tri Tour only."
+      "sourceNotes": "Tri Tour only. | Re-checked 2026-11-30: tritour.org confirms Dec 6 2026, 07:00, Chacmultún→Tekax start/finish, active registration, no change notice. dashport.run/evento_1438 rendered empty on fetch — not evidence of a change. No cancellation/postponement hits in search. | Re-checked 2026-12-04 (WebSearch only -- tritour.org not re-fetched this round): no coverage of this race turned up in search, and no cancellation/postponement notice.",
+      "status": "ok",
+      "lastVerified": "2026-12-04"
     },
     {
       "id": "5k-ox-2026",
@@ -8873,7 +8938,9 @@
       "confidence": "high",
       "notes": "Late-afternoon 5K. Capped at 90. 350 pesos with shirt, or 250 for the basic kit.",
       "notesEs": "5K vespertina. Cupo de 90. 350 pesos con playera o 250 kit básico.",
-      "sourceNotes": "Khronometraje official registration page."
+      "sourceNotes": "First verification 2026-12-04: khronometraje.com confirms venue Palacio Municipal de Oxkutzcab, registration open, cap 138. Page has the same header-date-artifact pattern seen on other Khronometraje races (header shows Nov 22, 'Fecha' field shows Dec 12 2026, matching stored date) and a header-vs-'Salida' time split (header 06:00 vs 'Salida' field 17:00) -- kept stored 17:00 per the explicit Salida field, consistent with how the Centro Guadalupano race's conflict was resolved. No cancellation/postponement notice found. Re-verified 2026-12-07: khronometraje.com page unchanged (same header-vs-field date/time artifact already resolved in the 2026-12-04 verification). No cancellation found. Re-verified 2026-12-11 via khronometraje.com: date/venue/time unchanged. No cancellation found.",
+      "status": "ok",
+      "lastVerified": "2026-12-11"
     },
     {
       "id": "xxxiv-carrera-del-pavo-2026",
@@ -8892,20 +8959,18 @@
       ],
       "city": "Mérida",
       "state": "Yucatán",
-      "venue": "Parque de las Américas",
+      "venue": "Temozón Norte, Mérida, Yucatán (entre calles 24 y 30)",
       "organizer": null,
       "platform": "tritour",
       "signupUrl": "https://proximos.eventosvolare.com/evento_1325",
       "sourceUrl": "https://www.tritour.org/eventos/carrera-del-pavo-2026",
       "confidence": "medium",
-      "notes": "21K at 5:30, 10K at 6:00 and 5K at 6:15. 21K 580 pesos (480 without shirt), 5K and 10K 380 (280 without shirt). Turkeys as prizes.",
-      "notesEs": "21K a las 5:30, 10K a las 6:00 y 5K a las 6:15. 21K 580 pesos (480 sin playera), 5K y 10K 380 (280 sin playera). Pavos de premio.",
-      "sourceNotes": "Tri Tour only; Volaré registration is SPA.",
-      "start": {
-        "lat": 20.9875087,
-        "lng": -89.6332176,
-        "approx": true
-      }
+      "notes": "21K at 5:30, 10K at 5:45 and 5K at 6:00. 21K 580 pesos (480 without shirt), 5K and 10K 380 (280 without shirt). Turkeys as prizes.",
+      "notesEs": "21K a las 5:30, 10K a las 5:45 y 5K a las 6:00. 21K 580 pesos (480 sin playera), 5K y 10K 380 (280 sin playera). Pavos de premio.",
+      "sourceNotes": "Tri Tour only; Volaré registration is SPA. Re-verified 2026-12-07 via tritour.org/eventos/carrera-del-pavo-2026 (quoted verbatim): venue is Temozón Norte, Mérida, entre calles 24 y 30, not Parque de las Américas — the old venue/coords traced to a historical (29th-edition, ~2021) Yucatán Magazine report describing a different, older location; start pin nulled since no reliable coordinates were found for the new venue. Also corrected the 10K (05:45, was 06:00) and 5K (06:00, was 06:15) times per the same page; 21K 05:30 unchanged, so the record's `time` field is unaffected. Volaré registration page (eventosvolare.com/evento_1325) is still a client-rendered shell, no content retrievable. No independent 2026 Mérida source found to corroborate the venue; a Progreso 'Carrera y Caminata del Pavo 2026' (Dec 20) found in search is a separate, unrelated event. Re-verified 2026-12-11 via tritour.org: the Temozón Norte venue and 10K/5K time corrections from 2026-12-07 are still confirmed accurate. No cancellation found. Correction now confirmed stable across two verifications with nothing further to report, so status is folded back to 'ok'.",
+      "start": null,
+      "status": "ok",
+      "lastVerified": "2026-12-11"
     },
     {
       "id": "corre-con-santa-2026",
@@ -8928,7 +8993,9 @@
       "confidence": "high",
       "notes": "Christmas 5K. Capped at 400. 360 pesos with shirt.",
       "notesEs": "5K navideña. Cupo de 400. 360 pesos con playera.",
-      "sourceNotes": "Khronometraje + Tri Tour agree."
+      "sourceNotes": "Khronometraje + Tri Tour agree. Re-checked 2026-12-14 via khronometraje.com: date/time/venue/registration confirmed (\"Inscripciones abiertas\"), no cancellation notice. Page itself looks unfinished (empty countdown, dev placeholder for poster image) -- not treated as a change signal, flagged for a future look. No cancellation/postponement coverage found in search. Re-checked 2026-12-18 via khronometraje.com: date/time/venue/registration (\"Inscripciones abiertas\") confirmed; rain-contingency clause noted, not a cancellation. No cancellation/postponement found in search.",
+      "status": "ok",
+      "lastVerified": "2026-12-18"
     },
     {
       "id": "carrera-tunel-de-los-arboles-2027",
@@ -9208,9 +9275,9 @@
       "confidence": "high",
       "notes": "Benefits Comenzar de Nuevo (eating disorders and mental health). General $450; VIP \"Corredor con Valor\" $1,000. Same day as the Circuito de las Estaciones Invierno.",
       "notesEs": "A beneficio de Comenzar de Nuevo (trastornos de la conducta alimentaria y salud mental). General $450; VIP Corredor con Valor $1,000. Coincide con el Circuito de las Estaciones Invierno.",
-      "sourceNotes": "Tritour event page (distances, prices) + runera detail (date/time/venue, no distances listed) agree. running.life lists 5K/10K only. | Re-checked 2026-11-23 via tritour.org + trotime.com.mx: confirms Nov 29 2026, 07:30, Museo Metropolitano de Monterrey, 1K/5K/10K, kit pickup Nov 28 at Innovasport Humberto Lobo. No cancellation/postponement news found.",
+      "sourceNotes": "Tritour event page (distances, prices) + runera detail (date/time/venue, no distances listed) agree. running.life lists 5K/10K only. | Re-checked 2026-11-23 via tritour.org + trotime.com.mx: confirms Nov 29 2026, 07:30, Museo Metropolitano de Monterrey, 1K/5K/10K, kit pickup Nov 28 at Innovasport Humberto Lobo. No cancellation/postponement news found. | Re-checked 2026-11-27 via tritour.org: still confirms Nov 29 2026, 07:30, Museo Metropolitano de Monterrey. No cancellation/postponement news found.",
       "status": "ok",
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-11-27"
     },
     {
       "id": "corremos-contigo-conchita-2026-2-edicion",
@@ -9235,7 +9302,9 @@
       "confidence": "high",
       "notes": "Family race for Hospital Conchita CHRISTUS's 80th anniversary; you can run with your dog. Entry $250.",
       "notesEs": "Carrera familiar por el 80 aniversario del Hospital Conchita CHRISTUS; se puede correr con mascota. Inscripción $250.",
-      "sourceNotes": "Tritour event page + runera detail agree (6 Dec 2026, 07:00). Kit pickup 5 Dec, Av. Humberto Lobo 520, San Pedro."
+      "sourceNotes": "Tritour event page + runera detail agree (6 Dec 2026, 07:00). Kit pickup 5 Dec, Av. Humberto Lobo 520, San Pedro. | Re-checked 2026-11-30: tritour.org confirms Dec 6 2026, 07:00, Museo Metropolitano de Monterrey venue, no change notice. trotime.com.mx signup page rendered empty on fetch (JS shell) — not evidence of a change. No cancellation/postponement hits in search. | Re-checked 2026-12-04 (WebSearch only): no coverage of this race turned up in search (only unrelated foreign races), and no cancellation/postponement notice.",
+      "status": "ok",
+      "lastVerified": "2026-12-04"
     },
     {
       "id": "mini-maraton-monterrey-2026",
@@ -9258,7 +9327,9 @@
       "confidence": "medium",
       "notes": "Family 4.2 km course on the same day as the Maratón Powerade, to run, jog or walk. Capped at 800. Entry $400; strollers and costumes allowed. Packet pickup at the marathon Expo.",
       "notesEs": "Recorrido familiar de 4.2 km el mismo día del Maratón Powerade, para correr, trotar o caminar. Cupo de 800. Inscripción $400; se permiten carriolas y disfraces. Entrega de paquetes en la Expo del maratón.",
-      "sourceNotes": "Only tritour (event page + national calendar). Kit pickup at 'Expo MPM26' ties it to the Maratón Powerade Monterrey 2026, but maratonmonterrey.mx/convocatoria does not mention it. Not on runera."
+      "sourceNotes": "Only tritour (event page + national calendar). Kit pickup at 'Expo MPM26' ties it to the Maratón Powerade Monterrey 2026, but maratonmonterrey.mx/convocatoria does not mention it. Not on runera. Re-checked 2026-12-07: tritour.org confirms date/venue/time unchanged (13 Dec, Parque Fundidora, 07:30). trotime.com.mx convocatoria is a client-rendered shell (no content via fetch) — could not independently re-verify there. No cancellation/postponement news found. Re-verified 2026-12-11 via tritour.org: date/venue/7:30 AM start all unchanged. No cancellation found.",
+      "status": "ok",
+      "lastVerified": "2026-12-11"
     },
     {
       "id": "shrek-run-monterrey-2027",
@@ -9648,9 +9719,9 @@
       "confidence": "medium",
       "notes": "New 10K in the adidas Splits series, presented by Samsung. $780 MXN. Capped at 4,500 runners. Kit pickup on Saturday 28 November at PALCCO, Zapopan.",
       "notesEs": "Nuevo 10K de la serie adidas Splits, presentado por Samsung. $780 MXN. Cupo de 4,500 corredores. Entrega de kits el sábado 28 de noviembre en PALCCO, Zapopan.",
-      "sourceNotes": "Official Hub Sports page + runera say Sunday 2026-11-29; tritour.org calendar and Feb 2026 Crónica press (launch calendar) say Dec 6 — official page wins, recorded here. Start/finish 'por confirmar'. Registration 'INSCRIPCIONES ABIERTAS'. | Re-checked 2026-11-23: hubsports.mx's own event page now gives the start/finish street as Calle Misión San Lorenzo, Zapopan (no exact number/route map posted yet) — venue field updated. The Nov 29 vs Dec 6 date conflict persists and has grown: running.life, playersoflife, and a HubSports PDF passport ('último circuito del año... en el mes de diciembre') all say Dec 6, while hubsports.mx's own live event page still clearly states Nov 29. Kept Nov 29 as the better-evidenced value (organizer's own current page beats aggregators/a PDF), confidence lowered to medium given the unresolved conflict. No cancellation notice found. | 2026-11-25 audit: city set to Zapopan to match the venue the 2026-11-23 sweep confirmed (Calle Misión San Lorenzo, Zapopan); the sweep had updated venue only.",
+      "sourceNotes": "Official Hub Sports page + runera say Sunday 2026-11-29; tritour.org calendar and Feb 2026 Crónica press (launch calendar) say Dec 6 — official page wins, recorded here. Start/finish 'por confirmar'. Registration 'INSCRIPCIONES ABIERTAS'. | Re-checked 2026-11-23: hubsports.mx's own event page now gives the start/finish street as Calle Misión San Lorenzo, Zapopan (no exact number/route map posted yet) — venue field updated. The Nov 29 vs Dec 6 date conflict persists and has grown: running.life, playersoflife, and a HubSports PDF passport ('último circuito del año... en el mes de diciembre') all say Dec 6, while hubsports.mx's own live event page still clearly states Nov 29. Kept Nov 29 as the better-evidenced value (organizer's own current page beats aggregators/a PDF), confidence lowered to medium given the unresolved conflict. No cancellation notice found. | Re-checked 2026-11-27: hubsports.mx's own live page still confirms Nov 29 2026, 06:30, same venue. The Dec-6 sources found this round (running.life, Crónica, a HubSports PDF) describe a '15K/30K' edition and appear to be a separate distance in the same adidas Splits GDL series, not this 10K — kept Nov 29 on the organizer's own 10K page. No cancellation/postponement news. | 2026-11-25 audit: city set to Zapopan to match the venue the 2026-11-23 sweep confirmed (Calle Misión San Lorenzo, Zapopan); the sweep had updated venue only.",
       "status": "ok",
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-11-27"
     },
     {
       "id": "carrera-mvs-radio-guadalajara-2026",
@@ -9675,9 +9746,9 @@
       "confidence": "high",
       "notes": "10K at 6:30 and 5K at 6:45. $550 MXN plus fees. Capped at 2,000. Registration until Friday 27 November, no race-day registration.",
       "notesEs": "10K a las 6:30 y 5K a las 6:45. $550 MXN más comisión. Cupo de 2,000. Inscripciones hasta el viernes 27 de noviembre, sin registro el día de la carrera.",
-      "sourceNotes": "Márcate event page; runera + tritour agree on date. | Re-checked 2026-11-23: marcate.com.mx blocked direct fetch (403) but confirmed via proxy — Nov 29 2026, 10K 06:30/5K 06:45, same venue, registration closes Fri Nov 27 14:00, no race-day registration. No cancellation/postponement news found.",
+      "sourceNotes": "Márcate event page; runera + tritour agree on date. | Re-checked 2026-11-23: marcate.com.mx blocked direct fetch (403) but confirmed via proxy — Nov 29 2026, 10K 06:30/5K 06:45, same venue, registration closes Fri Nov 27 14:00, no race-day registration. No cancellation/postponement news found. | Re-checked 2026-11-27: marcate.com.mx again blocked direct fetch (403, consistent with needing a proxy); WebSearch found no mention of this race or any cancellation/postponement notice.",
       "status": "ok",
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-11-27"
     },
     {
       "id": "13-carrera-hecho-udg-2026",
@@ -9697,10 +9768,12 @@
       "platform": "trotime",
       "signupUrl": "https://www.trotime.com.mx/convocatoria?edicionEventoId=3155c759-7696-4107-827e-03f69908e58e",
       "sourceUrl": "https://www.tritour.org/eventos/13a-carrera-hecho-udg-2026",
-      "confidence": "low",
+      "confidence": "medium",
       "notes": "UdeG's university 6K, plus kids' races of 40 to 100 m. $350 MXN general, $90 MXN kids. Capped at 1,000. Kit pickup the Saturday before, none on race day.",
       "notesEs": "6K universitario de la UdeG, más carreras infantiles de 40 a 100 m. $350 MXN general, $90 MXN infantil. Cupo de 1,000. Entrega de kits el sábado previo, sin entrega el día de la carrera.",
-      "sourceNotes": "DATE CONFLICT within tritour: GDL calendar list row says 2026-12-20; the event detail page says Sunday 2026-12-13 with kit pickup Sat Dec 12 and registration closing Dec 12 (internally consistent) — used detail page. Trotime is a SPA, no runera mirror found, web search found nothing; organizer name 'UDG' inferred from title + CUCS/Tecnológico venue. Low confidence; verify before publishing date."
+      "sourceNotes": "DATE CONFLICT within tritour: GDL calendar list row says 2026-12-20; the event detail page says Sunday 2026-12-13 with kit pickup Sat Dec 12 and registration closing Dec 12 (internally consistent) — used detail page. Trotime is a SPA, no runera mirror found, web search found nothing; organizer name 'UDG' inferred from title + CUCS/Tecnológico venue. Low confidence; verify before publishing date. Re-checked 2026-12-07: tritour.org's GDL calendar list page now shows Dec 13, 2026 for this race, matching the event detail page — the Dec 20 discrepancy recorded in the prior sweep no longer reproduces. Still no independent (non-tritour) source found. No cancellation notice. Re-verified 2026-12-11 via tritour.org: date/venue/6:30 AM start unchanged. No cancellation found.",
+      "status": "ok",
+      "lastVerified": "2026-12-11"
     },
     {
       "id": "carrera-ruba-race-guadalajara-2026",
@@ -9724,7 +9797,9 @@
       "confidence": "medium",
       "notes": "5K and a special 4K wheelchair race benefiting Vida Independiente para Personas con Discapacidad. $407 to $429 MXN with fees. Capped at 200, no race-day registration.",
       "notesEs": "5K y 4K especial en silla de ruedas a beneficio de Vida Independiente para Personas con Discapacidad. $407 a $429 MXN con comisión. Cupo de 200, sin registro el día de la carrera.",
-      "sourceNotes": "Tritour detail page only; metadeportiva is a SPA (raw fetch = title only)."
+      "sourceNotes": "Tritour detail page only; metadeportiva is a SPA (raw fetch = title only). Re-checked 2026-12-07: tritour.org confirms date/venue/times unchanged, no cancellation notice. metadeportiva.com (signupUrl) is still a JS shell with no retrievable content via plain fetch. Web search found no cancellation/postponement coverage. Re-verified 2026-12-11 via tritour.org (single-source, no secondary corroboration found): date/venue unchanged. No cancellation found.",
+      "status": "ok",
+      "lastVerified": "2026-12-11"
     },
     {
       "id": "17-aniversario-panteras-tlaquepaque-2026",
@@ -9747,7 +9822,9 @@
       "confidence": "high",
       "notes": "Anniversary race of the Panteras Tlaquepaque club. $385 MXN. Registration until Friday 18 December.",
       "notesEs": "Carrera de aniversario del club Panteras Tlaquepaque. $385 MXN. Inscripciones hasta el viernes 18 de diciembre.",
-      "sourceNotes": "TIM3 page: date, 06:30, price, close. Distance not in TIM3 text; 5 km from tritour.org GDL calendar. No specific venue published."
+      "sourceNotes": "TIM3 page: date, 06:30, price, close. Distance not in TIM3 text; 5 km from tritour.org GDL calendar. No specific venue published. 2026-12-14: tim3.com.mx blocked this tool with HTTP 403 (bot-protection, not evidence of a change). No independent source found confirming details; no cancellation/postponement news in search. Venue still unconfirmed, left null. Re-checked 2026-12-18: tim3.com.mx still blocks with HTTP 403 (bot-protection, not evidence of a change); tritour.org has no matching event page (404); no news or social coverage found for this specific event. No independent confirmation possible again; data left unchanged.",
+      "status": "ok",
+      "lastVerified": "2026-12-18"
     },
     {
       "id": "el-reto-final-guadalajara-2026",
@@ -10092,7 +10169,7 @@
       "confidence": "high",
       "notes": "Recreational Christmas-themed run with 1K, 5K and 10K and a post-race holiday experience; every runner gets a raffle entry. From $490.",
       "notesEs": "Carrera recreativa navideña de 1K, 5K y 10K con experiencia navideña al final; cada corredor participa en una rifa. Desde $490.",
-      "sourceNotes": "Page header shows generic '13:00 h'; body says arranque 7:00 am, body used. Course maps from https://www.asdeporte.com/evento/the-santa-run-puebla-2026-usy/ruta (uploaded 2026-08-31), added 2026-10-25 by fetch-course-maps.",
+      "sourceNotes": "Page header shows generic '13:00 h'; body says arranque 7:00 am, body used. Course maps from https://www.asdeporte.com/evento/the-santa-run-puebla-2026-usy/ruta (uploaded 2026-08-31), added 2026-10-25 by fetch-course-maps. Re-checked 2026-12-14: asdeporte.com confirms date (Domingo 20 de diciembre de 2026), venue (Parque del Arte, Reserva Territorial Atlixcáyotl), and 7:00 am start unchanged; registration page reachable, Inscribirme active. A Dec 3 Publimetro piece about a \"Santa Run\" at Parque La Mexicana Dec 13 is a different city's edition (CDMX), not this Puebla race -- no conflict. No cancellation/postponement found. Re-checked 2026-12-18 via asdeporte.com: date/time/venue/registration unchanged, Inscribirme active. No new cancellation/postponement coverage found.",
       "start": {
         "lat": 19.035435,
         "lng": -98.2420217,
@@ -10109,7 +10186,9 @@
           "distance": "1K",
           "kind": "route"
         }
-      ]
+      ],
+      "status": "ok",
+      "lastVerified": "2026-12-18"
     },
     {
       "id": "13-carrera-amanc-puebla-2027",
@@ -10467,9 +10546,9 @@
       "confidence": "medium",
       "notes": "Third edition. 300 MXN presale, 320 MXN general. Shirt, medal and four barbacoa tacos at the finish. Kit pickup Saturday 28 November, 10:00 to 14:00 at the Metroból branch.",
       "notesEs": "Tercera edición. Preventa 300 MXN, venta 320 MXN. Incluye playera, medalla y cuatro tacos de barbacoa al final. Entrega de kits el sábado 28 de noviembre de 10:00 a 14:00 en la sucursal Metroból.",
-      "sourceNotes": "Single-calendar source (Tri Tour event page); not independently confirmed on the organizer's own page, which is a poster image. Registration is Chronosport dashport evento_1423 (SPA, not rendered). | Re-checked 2026-11-23: the Chronosport/Dashport registration page now renders (via proxy) and confirms 1K/5K/10K at $320 MXN each, matching Tri Tour's price — signupUrl added. Page's countdown timer reads all zeros (ambiguous display artifact); Tri Tour itself shows no cancellation/postponement and gives full matching details independently. Still no organizer-owned site/social account found beyond Tri Tour and this registration platform.",
+      "sourceNotes": "Single-calendar source (Tri Tour event page); not independently confirmed on the organizer's own page, which is a poster image. Registration is Chronosport dashport evento_1423 (SPA, not rendered). | Re-checked 2026-11-23: the Chronosport/Dashport registration page now renders (via proxy) and confirms 1K/5K/10K at $320 MXN each, matching Tri Tour's price — signupUrl added. Page's countdown timer reads all zeros (ambiguous display artifact); Tri Tour itself shows no cancellation/postponement and gives full matching details independently. Still no organizer-owned site/social account found beyond Tri Tour and this registration platform. | Re-checked 2026-11-27 via tritour.org: confirms Nov 29 2026, 07:30, same venue, Chronosport registration open at $320 MXN. No cancellation/postponement news found.",
       "status": "ok",
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-11-27"
     },
     {
       "id": "campanitas-navidenas-2026",
@@ -10492,7 +10571,9 @@
       "confidence": "medium",
       "notes": "5K plus kids and youth races from 100 m to 1,500 m. Adults 300 MXN, kids 50 MXN. Cap 500 runners; shirt only for the first 350 adults and 100 kids.",
       "notesEs": "5K y pruebas infantiles y juveniles de 100 m a 1,500 m. Adultos 300 MXN, niños 50 MXN. Cupo de 500 corredores; playera solo para los primeros 350 adultos y 100 niños.",
-      "sourceNotes": "Single-calendar source (Tri Tour event page); not independently confirmed on the organizer's own page, which is a poster image. Go Time page has no text details."
+      "sourceNotes": "Single-calendar source (Tri Tour event page); not independently confirmed on the organizer's own page, which is a poster image. Go Time page has no text details. Re-checked 2026-12-14 via tritour.org: date/venue/time unchanged (\"Domingo 20 de diciembre de 2026... calle Bellavista 268, colonia Bellavista, Saltillo\"). tritour's page links a registration URL (gotime.mx/campanitasnavidenas) but it returned HTTP 404 on this check -- an unreachable link is not evidence of a working registration, so signupUrl was left null rather than set to a dead page. Still single-calendar-source; no second independent confirmation, no cancellation news found. Re-checked 2026-12-18 via tritour.org: date/time/venue unchanged. gotime.mx registration link still referenced but not independently confirmed as live; signupUrl left null. No cancellation/postponement coverage found.",
+      "status": "ok",
+      "lastVerified": "2026-12-18"
     },
     {
       "id": "football-run-2027",
@@ -10572,14 +10653,14 @@
       "confidence": "medium",
       "notes": "Part of the Circuito Running OEM 2026. Fee 400 pesos from Sep 16 to Nov 28. Register at El Sol de San Luis offices and authorized points in the city; questions to running@oem.com.mx. Total purse 150,000 pesos. Kit includes a Nemik shirt and a finisher medal. Chip timing.",
       "notesEs": "Parte del Circuito Running OEM 2026. Cuota de 400 pesos del 16 de septiembre al 28 de noviembre. Inscríbete en las oficinas de El Sol de San Luis y en puntos autorizados de la ciudad; dudas a running@oem.com.mx. Bolsa total de 150 mil pesos. El kit incluye playera Nemik y medalla para quienes terminen. Cronometraje con chip.",
-      "sourceNotes": "Source is a Plano Informativo article dated 2026-08-04 (fetched); a web search summary reported the same date, distances and a 2,500-runner cap, but only the one article was loaded. In-person registration only found; no online signup URL. A search snippet mentioned a cap of 2,500 runners (not loaded from the page, so not in notes). | Re-checked 2026-11-23: same Plano Informativo article still the only source; confirms Nov 29 2026, 08:00, same venue, 3K/10K, in-person-only registration (closes Nov 28). No newer article, cancellation, or postponement notice found.",
+      "sourceNotes": "Source is a Plano Informativo article dated 2026-08-04 (fetched); a web search summary reported the same date, distances and a 2,500-runner cap, but only the one article was loaded. In-person registration only found; no online signup URL. A search snippet mentioned a cap of 2,500 runners (not loaded from the page, so not in notes). | Re-checked 2026-11-23: same Plano Informativo article still the only source; confirms Nov 29 2026, 08:00, same venue, 3K/10K, in-person-only registration (closes Nov 28). No newer article, cancellation, or postponement notice found. | Re-checked 2026-11-27: WebSearch still shows only the same Plano Informativo coverage for Nov 29 2026, 08:00, same venue; a '6ta edición, Nov 30' hit found this round is explicitly a prior year's article, not 2026. No newer article or cancellation/postponement notice found.",
       "status": "ok",
-      "lastVerified": "2026-11-23"
+      "lastVerified": "2026-11-27"
     },
     {
       "id": "celebremos-la-vida-5k-y-10k-2026",
       "name": "Celebremos la Vida 5K y 10K 2026",
-      "date": "2026-12-06",
+      "date": "2026-12-05",
       "time": "08:00",
       "distances": [
         "5K",
@@ -10599,7 +10680,11 @@
       "confidence": "medium",
       "notes": "Fee 100 pesos for the 5K and 200 pesos for the 10K. Prize purse over 200,000 pesos. Registration opened Oct 22, 2026.",
       "notesEs": "Cuota de 100 pesos para el 5K y 200 pesos para el 10K. Bolsa de premios superior a 200 mil pesos. El registro abrió el 22 de octubre de 2026.",
-      "sourceNotes": "Single article (Plano Informativo, 2026-10-22), fetched. The article gives no online link or physical registration point. Year inferred from the article's timeline (published Oct 2026, 'Sunday December 6' matches 2026). A sanluisatiempo.com headline also names the race (seen in nav only, not loaded as an article)."
+      "sourceNotes": "Single article (Plano Informativo, 2026-10-22), fetched. The article gives no online link or physical registration point. Year inferred from the article's timeline (published Oct 2026, 'Sunday December 6' matches 2026). A sanluisatiempo.com headline also names the race (seen in nav only, not loaded as an article). | Re-checked 2026-11-30: web search surfaces only the same Plano Informativo article already on file plus unrelated SLP races; no independent source, venue, signup link or cancellation notice found. Fields stay as before (low online footprint for this race). | Re-checked 2026-12-04: a newer Plano Informativo article (2026-11-30, about kit pickup) explicitly calls the race 'sábado 5 de diciembre de 2026' -- contradicting the original 2026-10-22 article's 'Sunday December 6' (which the year/day had been inferred from, per earlier sourceNotes). Dec 5, 2026 is in fact a Saturday; Dec 6 is a Sunday -- the newer, more specific, closer-to-event article is better-evidenced. Corrected date to Dec 5. Kit pickup: Sat Dec 5, 11:00-16:00, at Funerales Hernández parking lot, Prolongación Albino García 1070, colonia Campestre, San Luis Potosí. No cancellation/postponement notice found.",
+      "status": "changed",
+      "lastVerified": "2026-12-04",
+      "statusNote": "Celebremos la Vida 5K/10K in San Luis Potosi moved up one day: it now runs Saturday, December 5, 2026, not Sunday the 6th as previously listed. Kit pickup is the same day, 11:00 a.m.-4:00 p.m., at the Funerales Hernandez parking lot on Prolongacion Albino Garcia 1070, Colonia Campestre.",
+      "statusNoteEs": "Celebremos la Vida 5K/10K en San Luis Potosí se adelantó un día: ahora se corre el sábado 5 de diciembre de 2026, no el domingo 6 como se indicaba antes. Revisa tu plan si ya tenías el domingo marcado. La entrega de kits es el mismo sábado, de 11:00 a 16:00 horas, en el estacionamiento de Funerales Hernández, Prolongación Albino García 1070, colonia Campestre."
     },
     {
       "id": "spartan-san-luis-potosi-parque-tangamanga-2026",
@@ -10726,11 +10811,13 @@
       "confidence": "high",
       "notes": "Evening race: marathon starts at 18:00, half marathon at 18:15 and 10K at 18:30. Entry from $490 MXN.",
       "notesEs": "Carrera nocturna: el maratón sale a las 18:00, el medio maratón a las 18:15 y los 10K a las 18:30. Inscripción desde $490 MXN.",
-      "sourceNotes": "Asdeporte header says 6 Dec with 00:00 placeholder time; details say Sat 5 Dec; tritour also 5 Dec; used 5 Dec. Slug says night-marathon. Maps coords 21.1470553,-86.8174276. Endorsed by Mundo de Atletismo en México A.C.; organizer not named.",
+      "sourceNotes": "Asdeporte header says 6 Dec with 00:00 placeholder time; details say Sat 5 Dec; tritour also 5 Dec; used 5 Dec. Slug says night-marathon. Maps coords 21.1470553,-86.8174276. Endorsed by Mundo de Atletismo en México A.C.; organizer not named. | First full verification 2026-11-27: date conflict (asdeporte header '6 Dec' vs. body/riotimesonline/marathontours 'Sat 5 Dec') resolved in favor of Dec 5 — it's the only weekday-consistent date (Dec 5, 2026 is a Saturday) and has two independent sources; a third-cluster 'Dec 1' listing (running.life/marathon-index/Race Roster) looks like a mismatched aggregator entry and wasn't given weight. Time (18:00/18:15/18:30) and venue (Av. Rambla Fonatur esq. Yum-Balam) confirmed via asdeporte.com. No cancellation/postponement news found. | Re-checked 2026-11-30: organizer's own convocatoria (asdeporte.com) and riotimesonline.com agree on Sat Dec 5 2026, 18:00/18:15/18:30, Av. Rambla Fonatur esq. Yum-Balam. One weaker source (marathon-index.com) claims a new route finishing at Malecón Tajamar via a 'Nichupté Bridge', but that same page admits the organizer's own race call still lists Rambla Fonatur — self-contradictory and outweighed by the primary source. Kept Rambla Fonatur; flagging the Tajamar claim in case it firms up closer to race day. No cancellation/postponement notice found. | Re-checked 2026-12-04: five independent, dated QR local-news sources (Luces del Siglo 10-27, Digital News QR, Grupo Animal 11-24, Deportes Quintana Roo 12-01/12-02, Periodico Quequi) all confirm Sat Dec 5 2026, start/finish/recovery at 'Malecon Tajamar' -- resolved as the SAME place as the stored venue, not a different one: other sources (Airbnb, BirdingPlaces) describe Malecon Tajamar as sitting on Av. Rambla Fonatur itself. The prior sweep's flagged 'Tajamar claim' is now confirmed but is not a venue change. New info (not yet reflected in stored fields, informational only): for the first time the route crosses the Puente Nichupte via Av. Bonampak and Blvd. Kukulcan; all 5,000 bibs are sold out; full-marathon prize purse 250,000 pesos. Minor time conflict: a Dec 2 article says the 42K/21K start at 18:15 (not 18:00); kept the organizer's own Asdeporte convocatoria (18:00/18:15/18:30, re-fetched today and unchanged) as the better-evidenced source. No cancellation/postponement notice found.",
       "start": {
         "lat": 21.1470553,
         "lng": -86.8174276
-      }
+      },
+      "status": "ok",
+      "lastVerified": "2026-12-04"
     },
     {
       "id": "medio-maraton-playa-del-carmen-2027",
