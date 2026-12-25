@@ -1811,7 +1811,9 @@
         "lng": -100.2847,
         "approx": true
       },
-      "sourceNotes": "Idemsport lists Dec 31; AANL shows a Dec 27-31 range."
+      "sourceNotes": "Idemsport lists Dec 31; AANL shows a Dec 27-31 range. Re-checked 2026-12-25: idemsport.com (sourceUrl) blocked by a Cloudflare bot-check wall; found the organizer page at asociaciondeatletismonl.com/2026/11/25/reto-final-2026/ confirming the race is on for this cycle, but its date/venue/time are inside an unreadable convocatoria image. No live signupUrl found. No cancellation/postponement signal found (a Dec 22 Parque Fundidora fraud alert names three unrelated unauthorized races, not this one). Unreachable sources are not evidence of a change; fields left as-is.",
+      "status": "ok",
+      "lastVerified": "2026-12-25"
     },
     {
       "id": "medio-maraton-cdmx-2026",
@@ -2073,7 +2075,10 @@
       "notesEs": "Clásica de fin de año; precio escalonado de $599 a $899 MXN.",
       "distanceTags": [
         "15K"
-      ]
+      ],
+      "status": "ok",
+      "lastVerified": "2026-12-25",
+      "sourceNotes": "Re-verified 2026-12-25 via running.life and TimeOutMexico: date (Dec 31), time (06:30), venue (Paseo de la Reforma, start at Ángel de la Independencia), and 12K distance all confirmed unchanged against the existing record. signupUrl (emociondeportiva.com) confirmed as the correct current registration page (client-rendered, linked independently from running.life). No cancellation/postponement found. Minor unresolved inconsistency pre-dating this check: distanceTags still says 15K vs. distances 12K — flagging, not correcting, outside sweep scope."
     },
     {
       "id": "minions-run-cdmx-2026",
@@ -7630,8 +7635,8 @@
       "statusNote": "Confirmed for Dec 27, 2026 via Asdeporte: same venue, 07:30 start, registration open.",
       "notes": "Year-end race with 6.5K and 13K and over $67,000 MXN in prize money. From $350 MXN.",
       "notesEs": "Carrera de fin de año con 6.5K y 13K y más de $67,000 MXN en premios. Desde $350 MXN.",
-      "lastVerified": "2026-12-21",
-      "sourceNotes": "Organizer name not stated (contact pavigue@outlook.com, same as Jonnatan Morales/Cruz Roja). Coords 19.2849387,-99.6762522. Re-checked 2026-12-21: Asdeporte datos-del-evento confirms date/time/venue unchanged, inscripcion page active (now shows $450 MXN / $405 Plus, vs. $350 MXN in notes — price drift not corrected per sweep scope, flagging for a future data pass). Web search for pospuesto/cancelado/aviso found nothing relevant. Course maps from https://www.asdeporte.com/evento/10ma-edicio-n-la-gran-carrera-fin-de-an-o-toluca-2026-y8d/ruta (uploaded 2026-12-10), added 2026-12-21 by fetch-course-maps.",
+      "lastVerified": "2026-12-25",
+      "sourceNotes": "Organizer name not stated (contact pavigue@outlook.com, same as Jonnatan Morales/Cruz Roja). Coords 19.2849387,-99.6762522. Re-checked 2026-12-21: Asdeporte datos-del-evento confirms date/time/venue unchanged, inscripcion page active (now shows $450 MXN / $405 Plus, vs. $350 MXN in notes — price drift not corrected per sweep scope, flagging for a future data pass). Web search for pospuesto/cancelado/aviso found nothing relevant. Course maps from https://www.asdeporte.com/evento/10ma-edicio-n-la-gran-carrera-fin-de-an-o-toluca-2026-y8d/ruta (uploaded 2026-12-10), added 2026-12-21 by fetch-course-maps. Re-checked 2026-12-25 (2 days out): Asdeporte datos-del-evento page confirms date/time/venue unchanged; inscripcion page still active (Inscribirme button, $450/$405 MXN). No cancellation/postponement notice found via targeted search.",
       "start": {
         "lat": 19.2849387,
         "lng": -99.6762522,
@@ -8003,8 +8008,8 @@
       "statusNote": "Confirmed for Dec 27, 2026 via Carreras México and Tri Tour: same venue, 07:55/08:00 starts, registration open through Dec 25.",
       "notes": "Last race of the year, 'La última y nos vamos'. 5.4 km starts 07:55, 10.4 km at 08:00. $325 MXN in October, $350 from Nov 1 to Dec 26 (plus fees). Cap of 500. Kit pickup Sat Dec 26, 10:00-16:00 at the venue.",
       "notesEs": "La última carrera del año, 'La última y nos vamos'. Salida de 5.4 km a las 07:55 y de 10.4 km a las 08:00. $325 MXN en octubre y $350 del 1 de noviembre al 26 de diciembre (más cargos). Cupo de 500. Entrega de kits el sábado 26 de diciembre, de 10:00 a 16:00, en la sede.",
-      "lastVerified": "2026-12-21",
-      "sourceNotes": "Carreras México registration page (open) and Tri Tour (tritour.org/eventos/carrera-san-silvestre-hercules-2026) and Runera all agree. Organizer name not stated on fetched pages. Re-checked 2026-12-21: both sites still show Dec 27, La Purísima venue, registration open ($350 MXN, closes Dec 25 per Carreras México; convocatoria on Tri Tour says Dec 26 or sellout — minor source conflict, Carreras México's own deadline kept as better-evidenced). No cancellation/postponement signal found via web search."
+      "lastVerified": "2026-12-25",
+      "sourceNotes": "Carreras México registration page (open) and Tri Tour (tritour.org/eventos/carrera-san-silvestre-hercules-2026) and Runera all agree. Organizer name not stated on fetched pages. Re-checked 2026-12-21: both sites still show Dec 27, La Purísima venue, registration open ($350 MXN, closes Dec 25 per Carreras México; convocatoria on Tri Tour says Dec 26 or sellout — minor source conflict, Carreras México's own deadline kept as better-evidenced). No cancellation/postponement signal found via web search. Re-checked 2026-12-25 (2 days out): date/time/venue unchanged on Carreras México and Tri Tour. Registration now shows \"Se agotaron los lugares de este evento\" (sold out, waitlist offered) on Carreras México — a sell-out, not a cancellation; race is still happening, signupUrl left as-is. No cancellation/postponement signal found."
     },
     {
       "id": "serial-atletico-delegacional-de-tijuana-2026-etapa-9",
@@ -9861,7 +9866,9 @@
       "confidence": "medium",
       "notes": "The last race of the year, on 31 December. 5K and 10K. $490 MXN plus fees. Personalized bib and medal if you register before 15 November.",
       "notesEs": "La última carrera del año, el 31 de diciembre. 5K y 10K. $490 MXN más comisión. Número y medalla personalizados si te inscribes antes del 15 de noviembre.",
-      "sourceNotes": "Tritour detail + list agree; Trotime is a SPA and no runera mirror page exists yet, so single-calendar."
+      "sourceNotes": "Tritour detail + list agree; Trotime is a SPA and no runera mirror page exists yet, so single-calendar. Re-checked 2026-12-25: tritour.org (sourceUrl) confirms date (Dec 31), time (07:30), venue (Parque Metropolitano de Guadalajara), distances (5K/10K) and fee ($490 MXN) unchanged, with a live \"Faltan 6 días\" countdown consistent with today. signupUrl (trotime.com.mx) remains a client-rendered shell that cannot be read as text — same pre-existing limitation, not evidence of a change. No cancellation/postponement signal found.",
+      "status": "ok",
+      "lastVerified": "2026-12-25"
     },
     {
       "id": "carrera-mcdonald-s-guadalajara-2026",
