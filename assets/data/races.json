@@ -1811,9 +1811,9 @@
         "lng": -100.2847,
         "approx": true
       },
-      "sourceNotes": "Idemsport lists Dec 31; AANL shows a Dec 27-31 range. Re-checked 2026-12-25: idemsport.com (sourceUrl) blocked by a Cloudflare bot-check wall; found the organizer page at asociaciondeatletismonl.com/2026/11/25/reto-final-2026/ confirming the race is on for this cycle, but its date/venue/time are inside an unreadable convocatoria image. No live signupUrl found. No cancellation/postponement signal found (a Dec 22 Parque Fundidora fraud alert names three unrelated unauthorized races, not this one). Unreachable sources are not evidence of a change; fields left as-is.",
+      "sourceNotes": "Idemsport lists Dec 31; AANL shows a Dec 27-31 range. Re-checked 2026-12-28: idemsport.com (sourceUrl) now readable (no bot-check wall this time) and confirms \"5K/10K Reto Final 13a Ed.\" on Dec 31 at Fundidora, organizer Trotime. asociaciondeatletismonl.com/2026/11/25/reto-final-2026/ re-checked, still lists the race but date/venue/time remain inside an unreadable convocatoria image, no live signupUrl. Targeted search for cancellation/postponement (\"pospuesto\", \"cancelado\", \"aviso\") turned up nothing tied to this race. Fields unchanged.",
       "status": "ok",
-      "lastVerified": "2026-12-25"
+      "lastVerified": "2026-12-28"
     },
     {
       "id": "medio-maraton-cdmx-2026",
@@ -2077,8 +2077,8 @@
         "15K"
       ],
       "status": "ok",
-      "lastVerified": "2026-12-25",
-      "sourceNotes": "Re-verified 2026-12-25 via running.life and TimeOutMexico: date (Dec 31), time (06:30), venue (Paseo de la Reforma, start at Ángel de la Independencia), and 12K distance all confirmed unchanged against the existing record. signupUrl (emociondeportiva.com) confirmed as the correct current registration page (client-rendered, linked independently from running.life). No cancellation/postponement found. Minor unresolved inconsistency pre-dating this check: distanceTags still says 15K vs. distances 12K — flagging, not correcting, outside sweep scope."
+      "lastVerified": "2026-12-28",
+      "sourceNotes": "Re-verified 2026-12-28 via running.life and TimeOutMexico (emociondeportiva.com sourceUrl/signupUrl is still a client-rendered shell with no readable text): date (Dec 31), time (06:30), venue (Paseo de la Reforma, start at Ángel de la Independencia), and 12K distance all confirmed unchanged. Targeted search for cancellation/postponement (\"pospuesto\", \"cancelado\", \"aviso\") turned up nothing tied to this race — only unrelated nearby events (Reyes Run 5K, Carrera de Reyes) showed \"Cancelado\" labels. Minor unresolved inconsistency pre-dating this check: distanceTags still says 15K vs. distances 12K — flagging, not correcting, outside sweep scope."
     },
     {
       "id": "minions-run-cdmx-2026",
@@ -9866,9 +9866,9 @@
       "confidence": "medium",
       "notes": "The last race of the year, on 31 December. 5K and 10K. $490 MXN plus fees. Personalized bib and medal if you register before 15 November.",
       "notesEs": "La última carrera del año, el 31 de diciembre. 5K y 10K. $490 MXN más comisión. Número y medalla personalizados si te inscribes antes del 15 de noviembre.",
-      "sourceNotes": "Tritour detail + list agree; Trotime is a SPA and no runera mirror page exists yet, so single-calendar. Re-checked 2026-12-25: tritour.org (sourceUrl) confirms date (Dec 31), time (07:30), venue (Parque Metropolitano de Guadalajara), distances (5K/10K) and fee ($490 MXN) unchanged, with a live \"Faltan 6 días\" countdown consistent with today. signupUrl (trotime.com.mx) remains a client-rendered shell that cannot be read as text — same pre-existing limitation, not evidence of a change. No cancellation/postponement signal found.",
+      "sourceNotes": "Tritour detail + list agree; Trotime is a SPA and no runera mirror page exists yet, so single-calendar. Re-checked 2026-12-28: tritour.org (sourceUrl) confirms date (Dec 31), time (07:30), venue (Parque Metropolitano de Guadalajara), distances (5K/10K) and fee ($490 MXN) unchanged, with a live \"Faltan 3 días\" countdown consistent with today. signupUrl (trotime.com.mx) remains a client-rendered shell that cannot be read as text — same pre-existing limitation, not evidence of a change. Targeted search for cancellation/postponement turned up no results tied to this specific event. No cancellation/postponement signal found.",
       "status": "ok",
-      "lastVerified": "2026-12-25"
+      "lastVerified": "2026-12-28"
     },
     {
       "id": "carrera-mcdonald-s-guadalajara-2026",
